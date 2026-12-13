@@ -997,15 +997,10 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     7816-3-T1 \
-    android.frameworks.cameraservice.common-V1-ndk \
-    android.frameworks.cameraservice.device-V2-ndk \
-    android.frameworks.cameraservice.service-V2-ndk \
     android.frameworks.location.altitude-V2-ndk \
     android.frameworks.sensorservice-V1-ndk \
     android.frameworks.sensorservice@1.0 \
     android.hardware.audio.common@5.0 \
-    android.hardware.biometrics.common.thread \
-    android.hardware.biometrics.common.util \
     android.hardware.bluetooth.audio-impl \
     android.hardware.bluetooth.audio@2.0 \
     android.hardware.bluetooth.audio@2.1 \
@@ -1033,7 +1028,6 @@ PRODUCT_PACKAGES += \
     android.hardware.media@1.0 \
     android.hardware.nfc@1.0 \
     android.hardware.sensors@1.0 \
-    android.hardware.sensors@2.0-ScopedWakelock \
     android.hardware.sensors@2.0 \
     android.hardware.sensors@2.1 \
     android.hardware.thermal@1.0 \
@@ -1047,9 +1041,6 @@ PRODUCT_PACKAGES += \
     android.hidl.token@1.0 \
     android.media.audio.common.types-V2-ndk \
     android.media.audio.common.types-V3-ndk \
-    android.system.keystore2-V1-ndk \
-    android.system.net.netd-V1-ndk \
-    android.system.suspend-V1-ndk \
     com.qti.ois.bu63169gwz \
     com.qti.sensor.p19_aac_gc08a8_front_i \
     com.qti.sensor.p19_aac_ov50d40_main_ii \
@@ -1191,7 +1182,6 @@ PRODUCT_PACKAGES += \
     libaconfig_storage_read_api_cc \
     libadreno_utils \
     libagmclient \
-    libalsautilsv2 \
     libanc_night \
     libanc_single_rt_bokeh \
     libar-acdb \
@@ -1200,13 +1190,11 @@ PRODUCT_PACKAGES += \
     libar-pal \
     libarcsoft_beautyshot \
     libaudio_aidl_conversion_common_ndk \
-    libaudioaidlcommon \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioroute \
     libaudioserviceexampleimpl \
     libaudioutils \
-    libavservices_minijail \
     libbitmlenginev2 \
     libbluetooth_audio_session \
     libbluetooth_audio_session_aidl \
@@ -1232,11 +1220,7 @@ PRODUCT_PACKAGES += \
     libclang_rt.ubsan_standalone-aarch64-android \
     libcld80211 \
     libcneapiclient \
-    libcodec2 \
-    libcodec2_aidl \
-    libcodec2_hal_common \
     libcodec2_hidl_plugin \
-    libcodec2_vndk \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libconfigdb \
@@ -1248,45 +1232,33 @@ PRODUCT_PACKAGES += \
     libdisplayfeature \
     libdisplayfeatureservice \
     libdither \
-    libdmabufheap \
     libdrm \
     libdrmfs \
     libdrmutils \
     libdsi_netctrl \
     libdsutils \
-    libdumpstateutil \
     libeffects \
-    libeffectsconfig \
     libengineplugin \
-    libexif \
     libexpat \
     libeyecare \
     libfastcvdsp_stub \
     libfastcvopt \
     libfilefinder \
-    libflatbuffers-cpp \
     libflatmode \
     libfpsmonitor \
-    libgatekeeper \
     libgf_hal \
     libgps.utils \
     libgpu_tonemapper \
     libgralloc.qti \
     libgralloccore \
-    libgralloctypes \
     libgrallocutils \
     libgsl \
-    libgui \
-    libhardware_legacy \
     libhdr10plus \
     libhdrmode \
-    libhidltransport \
     libhidparser \
     libhistogram \
     libhistprocess \
-    libhwbinder \
     libidl \
-    libion \
     libipanat \
     libizat_client_api \
     libizat_core \
@@ -1313,9 +1285,6 @@ PRODUCT_PACKAGES += \
     liblzma \
     libmapperutils \
     libmdmdetect \
-    libmedia_helper \
-    libmediautils_vendor \
-    libmemunreachable \
     libmi-stc-HW-modulate \
     libmiBrightness \
     libmiSensorCtrl \
@@ -1336,7 +1305,6 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libnbaio_mono \
     libnetfilter_conntrack \
-    libnetutils \
     libnfnetlink \
     libnicm \
     libnicm_dsi \
@@ -1362,7 +1330,6 @@ PRODUCT_PACKAGES += \
     libpichdralgo \
     libpiex \
     libpng \
-    libpower \
     libprotobuf-cpp-full-21.12 \
     libprotobuf-cpp-lite-21.12 \
     libq-perflog \
@@ -1396,7 +1363,6 @@ PRODUCT_PACKAGES += \
     libqti-s3tf \
     libqti-scenariod \
     libqti-util \
-    libqti_vndfwk_detect \
     libqti_vndfwk_detect_vendor \
     libqtikeymint \
     libqtivibratoreffect \
@@ -1428,8 +1394,6 @@ PRODUCT_PACKAGES += \
     libsre \
     libssc \
     libssl \
-    libstagefright_aidl_bufferpool2 \
-    libstagefright_bufferpool@2.0.1 \
     libstagefright_foundation \
     libsynx \
     libsys_info_cache \
@@ -1437,8 +1401,6 @@ PRODUCT_PACKAGES += \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
-    libtinyalsa \
-    libtinyalsav2 \
     libtinycompress \
     libtinyxml2 \
     libtinyxml2_1 \
@@ -1451,7 +1413,6 @@ PRODUCT_PACKAGES += \
     libvideomode \
     libvmmem \
     libwifi-hal \
-    libwifi-system-iface \
     libwifiobserver \
     libwpa_client \
     libxiaomi_qcril \
@@ -1481,7 +1442,6 @@ PRODUCT_PACKAGES += \
     qcrilNr_aidl_common \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
-    qti-audio-types-aidl-V1-ndk \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
@@ -1521,7 +1481,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth_audio@2.1 \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
-    vendor.qti.hardware.camera.postproc-V1-ndk \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
