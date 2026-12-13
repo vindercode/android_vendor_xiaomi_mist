@@ -246,7 +246,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.graphics.allocator-V2-ndk_mist",
-    stem: "android.hardware.graphics.allocator-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -254,7 +253,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -302,7 +301,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.media.audio.common.types-V2-ndk_mist",
-    stem: "android.media.audio.common.types-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -310,7 +308,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.media.audio.common.types-V2-ndk.so",
+                "proprietary/vendor/lib64/android.media.audio.common.types-V2-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -5532,43 +5530,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbluetooth_audio_session_mist",
-    stem: "libbluetooth_audio_session",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libbluetooth_audio_session.so",
-            ],
-            shared_libs: [
-                "android.hardware.audio.common@5.0",
-                "android.hardware.bluetooth.audio@2.0",
-                "android.hardware.bluetooth.audio@2.1",
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libbluetooth_audio_session_aidl_mist",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libbluetooth_audio_session_aidl_mist",
-    stem: "libbluetooth_audio_session_aidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5576,7 +5538,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so",
+                "proprietary/vendor/lib64/libbluetooth_audio_session_aidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V4-ndk",
@@ -5628,6 +5590,40 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "libflatbuffers-cpp",
                 "server_configurable_flags",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbluetooth_audio_session_mist",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbluetooth_audio_session_mist.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.common@5.0",
+                "android.hardware.bluetooth.audio@2.0",
+                "android.hardware.bluetooth.audio@2.1",
+                "libbase",
+                "libcutils",
+                "libfmq",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libbluetooth_audio_session_aidl_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6130,29 +6126,6 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libclang_rt.ubsan_standalone-aarch64-android",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libdl",
-                "liblog",
             ],
         },
     },
@@ -7053,7 +7026,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libgralloctypes_mist",
-    stem: "libgralloctypes",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7061,7 +7033,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libgralloctypes.so",
+                "proprietary/vendor/lib64/libgralloctypes_mist.so",
             ],
             shared_libs: [
                 "android.hardware.graphics.common-V5-ndk",
@@ -9241,57 +9213,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libprotobuf-cpp-full-21.12",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libprotobuf-cpp-full-21.12.so",
-            ],
-            shared_libs: [
-                "libz",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libprotobuf-cpp-lite-21.12",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libprotobuf-cpp-lite-21.12.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libq-perflog",
     owner: "xiaomi",
     strip: {
@@ -11374,7 +11295,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libui_mist",
-    stem: "libui",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -11382,7 +11302,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libui.so",
+                "proprietary/vendor/lib64/libui_mist.so",
             ],
             shared_libs: [
                 "android.hardware.graphics.common-V5-ndk",

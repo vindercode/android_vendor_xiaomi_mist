@@ -1159,9 +1159,9 @@ PRODUCT_PACKAGES += \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl_mist \
     libbitmlenginev2 \
-    libbluetooth_audio_session_mist \
     libbluetooth_audio_session_aidl_mist \
     libbluetooth_audio_session_aidl_qti \
+    libbluetooth_audio_session_mist \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libbtnv \
@@ -1178,7 +1178,6 @@ PRODUCT_PACKAGES += \
     libcamxswispiqmodule \
     libcdsprpc \
     libchilog \
-    libclang_rt.ubsan_standalone-aarch64-android \
     libcneapiclient \
     libcodec2_hidl_plugin \
     libcolortempmode \
@@ -1281,8 +1280,6 @@ PRODUCT_PACKAGES += \
     libperfioctl \
     libperipheral_client \
     libpichdralgo \
-    libprotobuf-cpp-full-21.12 \
-    libprotobuf-cpp-lite-21.12 \
     libq-perflog \
     libqcbor \
     libqcc_file_agent \
