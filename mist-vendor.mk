@@ -1424,14 +1424,14 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
-    vendor.qti.hardware.display.color-V1-ndk \
-    vendor.qti.hardware.display.composer3-V1-ndk \
-    vendor.qti.hardware.display.config-V1-ndk \
-    vendor.qti.hardware.display.config-V2-ndk \
-    vendor.qti.hardware.display.config-V5-ndk \
-    vendor.qti.hardware.display.config-V7-ndk \
-    vendor.qti.hardware.display.demura-V1-ndk \
-    vendor.qti.hardware.display.postproc-V1-ndk \
+    vendor.qti.hardware.display.color-V1-ndk_mist \
+    vendor.qti.hardware.display.composer3-V1-ndk_mist \
+    vendor.qti.hardware.display.config-V1-ndk_mist \
+    vendor.qti.hardware.display.config-V2-ndk_mist \
+    vendor.qti.hardware.display.config-V5-ndk_mist \
+    vendor.qti.hardware.display.config-V7-ndk_mist \
+    vendor.qti.hardware.display.demura-V1-ndk_mist \
+    vendor.qti.hardware.display.postproc-V1-ndk_mist \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.fm-V1-ndk \
@@ -1495,14 +1495,11 @@ PRODUCT_PACKAGES += \
     ImsRtpService-aidl.xml \
     android.hardware.biometrics.face-v4.xml \
     android.hardware.gnss-aidl-service-qti.xml \
-    android.hardware.ir-service.example.xml \
     android.hardware.radio.config.xml \
     android.hardware.security.keymint-service-qti.xml \
-    android.hardware.sensors-multihal.xml \
     android.hardware.thermal-service.qti.xml \
     android.hardware.usb-service.qti.xml \
     android.hardware.usb.gadget-service.qti.xml \
-    android.hardware.wifi-service.xml \
     audioeffectservice_qti.xml \
     bluetooth_audio.xml \
     bluetooth_hci.xml \
