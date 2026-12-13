@@ -997,50 +997,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     7816-3-T1 \
-    android.frameworks.location.altitude-V2-ndk \
-    android.frameworks.sensorservice-V1-ndk \
-    android.frameworks.sensorservice@1.0 \
-    android.hardware.audio.common@5.0 \
+    android.frameworks.sensorservice-V1-ndk_mist \
     android.hardware.bluetooth.audio-impl \
-    android.hardware.bluetooth.audio@2.0 \
-    android.hardware.bluetooth.audio@2.1 \
-    android.hardware.bluetooth@1.0 \
-    android.hardware.camera.common@1.0 \
-    android.hardware.graphics.allocator@2.0 \
-    android.hardware.graphics.allocator@3.0 \
-    android.hardware.graphics.allocator@4.0 \
-    android.hardware.graphics.bufferqueue@1.0 \
-    android.hardware.graphics.bufferqueue@2.0 \
-    android.hardware.graphics.common@1.0 \
-    android.hardware.graphics.common@1.1 \
-    android.hardware.graphics.common@1.2 \
-    android.hardware.graphics.mapper@2.0 \
-    android.hardware.graphics.mapper@2.1 \
-    android.hardware.graphics.mapper@3.0 \
-    android.hardware.graphics.mapper@4.0 \
-    android.hardware.health@1.0 \
-    android.hardware.health@2.0 \
-    android.hardware.health@2.1 \
-    android.hardware.keymaster@3.0 \
-    android.hardware.keymaster@4.0 \
-    android.hardware.keymaster@4.1 \
-    android.hardware.media.bufferpool@2.0 \
-    android.hardware.media@1.0 \
-    android.hardware.nfc@1.0 \
-    android.hardware.sensors@1.0 \
-    android.hardware.sensors@2.0 \
-    android.hardware.sensors@2.1 \
-    android.hardware.thermal@1.0 \
-    android.hardware.thermal@2.0 \
-    android.hardware.usb.gadget@1.0 \
-    android.hardware.usb.gadget@1.1 \
-    android.hidl.allocator@1.0 \
-    android.hidl.memory@1.0 \
-    android.hidl.safe_union@1.0 \
-    android.hidl.token@1.0-utils \
-    android.hidl.token@1.0 \
-    android.media.audio.common.types-V2-ndk \
-    android.media.audio.common.types-V3-ndk \
     com.qti.ois.bu63169gwz \
     com.qti.sensor.p19_aac_gc08a8_front_i \
     com.qti.sensor.p19_aac_ov50d40_main_ii \
@@ -1179,7 +1137,6 @@ PRODUCT_PACKAGES += \
     libQSEEComAPI \
     libQtiRilLoadable \
     libSNPE \
-    libaconfig_storage_read_api_cc \
     libadreno_utils \
     libagmclient \
     libanc_night \
@@ -1189,22 +1146,17 @@ PRODUCT_PACKAGES += \
     libar-gsl \
     libar-pal \
     libarcsoft_beautyshot \
-    libaudio_aidl_conversion_common_ndk \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
-    libaudioroute \
     libaudioserviceexampleimpl \
-    libaudioutils \
     libbitmlenginev2 \
     libbluetooth_audio_session \
-    libbluetooth_audio_session_aidl \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
     libcamera2ndk_vendor \
-    libcamera_metadata \
     libcamxcommonutils \
     libcamxfacialfeatures \
     libcamxfdalgo \
@@ -1214,17 +1166,14 @@ PRODUCT_PACKAGES += \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
-    libcap \
     libcdsprpc \
     libchilog \
     libclang_rt.ubsan_standalone-aarch64-android \
-    libcld80211 \
     libcneapiclient \
     libcodec2_hidl_plugin \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libconfigdb \
-    libcrypto \
     libdataitems \
     libdiag \
     libdisplayconfig.qti \
@@ -1232,14 +1181,12 @@ PRODUCT_PACKAGES += \
     libdisplayfeature \
     libdisplayfeatureservice \
     libdither \
-    libdrm \
     libdrmfs \
     libdrmutils \
     libdsi_netctrl \
     libdsutils \
     libeffects \
     libengineplugin \
-    libexpat \
     libeyecare \
     libfastcvdsp_stub \
     libfastcvopt \
@@ -1262,10 +1209,7 @@ PRODUCT_PACKAGES += \
     libipanat \
     libizat_client_api \
     libizat_core \
-    libjpeg \
     libjson \
-    libjsoncpp \
-    libkeymaster_messages \
     libkeymasterdeviceutils \
     libkeymasterutils \
     libkeystore-engine-wifi-hidl \
@@ -1282,7 +1226,6 @@ PRODUCT_PACKAGES += \
     liblowi_common \
     liblx-ar_util \
     liblx-osal \
-    liblzma \
     libmapperutils \
     libmdmdetect \
     libmi-stc-HW-modulate \
@@ -1295,7 +1238,6 @@ PRODUCT_PACKAGES += \
     libmialgo_utils \
     libmiface \
     libmifpext_fod \
-    libminijail \
     libminkdescriptor \
     libminksocket_vendor \
     libmis6 \
@@ -1313,7 +1255,6 @@ PRODUCT_PACKAGES += \
     libnicm_netlink \
     libnicm_recovery \
     libnicm_utils \
-    libnl \
     liboffloadhal \
     libopencv \
     libopencv3a \
@@ -1328,8 +1269,6 @@ PRODUCT_PACKAGES += \
     libperfioctl \
     libperipheral_client \
     libpichdralgo \
-    libpiex \
-    libpng \
     libprotobuf-cpp-full-21.12 \
     libprotobuf-cpp-lite-21.12 \
     libq-perflog \
@@ -1371,7 +1310,6 @@ PRODUCT_PACKAGES += \
     libril-db \
     libril-legacy \
     librilqmimiscservices \
-    librmnetctl \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -1384,17 +1322,13 @@ PRODUCT_PACKAGES += \
     libsdmutils \
     libsdr2hdr \
     libseclog \
-    libsensorndkbridge \
+    libsensorndkbridge_mist \
     libsensorslog \
     libshsc \
     libsnsapi \
     libsoc_helper \
-    libspeexresampler \
-    libsqlite \
     libsre \
     libssc \
-    libssl \
-    libstagefright_foundation \
     libsynx \
     libsys_info_cache \
     libsystem_health_mon2 \
@@ -1402,14 +1336,10 @@ PRODUCT_PACKAGES += \
     libthreadutils \
     libtime_genoff \
     libtinycompress \
-    libtinyxml2 \
     libtinyxml2_1 \
     libtms_log_record \
     libtms_seimpl_tee \
     libtruetone \
-    libunwindstack \
-    libutilscallstack \
-    libvibratorutils \
     libvideomode \
     libvmmem \
     libwifi-hal \
@@ -1417,7 +1347,6 @@ PRODUCT_PACKAGES += \
     libwpa_client \
     libxiaomi_qcril \
     libxml \
-    libxml2 \
     libclearkeycasplugin \
     libdrmclearkeyplugin \
     nfc_nci.thn31nfc.tms \
@@ -1445,7 +1374,6 @@ PRODUCT_PACKAGES += \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
-    server_configurable_flags \
     libaudiopreprocessing \
     libbundleaidl \
     libbundlewrapper \
@@ -1469,7 +1397,6 @@ PRODUCT_PACKAGES += \
     tms-cos-dl-common \
     tms-cos-dl-ree \
     tms-utils \
-    vendor.display.config@2.0 \
     vendor.display.postproc@1.0 \
     vendor.libdpmframework \
     vendor.qti.ImsRtpService-V1-ndk \
@@ -1477,8 +1404,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factoryservice-V1-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
     vendor.qti.hardware.agm-V1-ndk \
-    vendor.qti.hardware.bluetooth_audio@2.0 \
-    vendor.qti.hardware.bluetooth_audio@2.1 \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
@@ -1489,7 +1414,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
-    vendor.qti.hardware.display.allocator@3.0 \
     vendor.qti.hardware.display.color-V1-ndk \
     vendor.qti.hardware.display.composer3-V1-ndk \
     vendor.qti.hardware.display.config-V1-ndk \
@@ -1497,13 +1421,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.config-V5-ndk \
     vendor.qti.hardware.display.config-V7-ndk \
     vendor.qti.hardware.display.demura-V1-ndk \
-    vendor.qti.hardware.display.mapper@2.0 \
-    vendor.qti.hardware.display.mapper@3.0 \
-    vendor.qti.hardware.display.mapper@4.0 \
-    vendor.qti.hardware.display.mapperextensions@1.0 \
-    vendor.qti.hardware.display.mapperextensions@1.1 \
-    vendor.qti.hardware.display.mapperextensions@1.2 \
-    vendor.qti.hardware.display.mapperextensions@1.3 \
     vendor.qti.hardware.display.postproc-V1-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.dsp-V1-ndk \
@@ -1628,11 +1545,11 @@ PRODUCT_PACKAGES += \
     android.hardware.power-service \
     android.hardware.secure_element-service-tms \
     android.hardware.security.keymint-service-qti \
-    android.hardware.sensors-service.multihal \
-    android.hardware.thermal-service.qti \
-    android.hardware.usb-service.qti \
+    android.hardware.sensors-service.multihal_mist \
+    android.hardware.thermal-service.qti_mist \
+    android.hardware.usb-service.qti_mist \
     android.hardware.usb.gadget-service.qti \
-    android.hardware.wifi-service \
+    android.hardware.wifi-service_mist \
     audiohalservice.qti \
     mifaced \
     qcrilNrd \
