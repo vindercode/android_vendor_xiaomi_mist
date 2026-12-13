@@ -74,7 +74,35 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth.audio-impl",
+    name: "android.hardware.audio.core.sounddose-V1-ndk_mist",
+    stem: "android.hardware.audio.core.sounddose-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.audio.core.sounddose-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.media.audio.common.types-V2-ndk_mist",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.bluetooth.audio-impl_mist",
+    stem: "android.hardware.bluetooth.audio-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -91,7 +119,201 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libfmq",
                 "liblog",
-                "libbluetooth_audio_session_aidl",
+                "libbluetooth_audio_session_aidl_mist",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.camera.common-V2-ndk_mist",
+    stem: "android.hardware.camera.common-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.camera.device-V1-ndk_mist",
+    stem: "android.hardware.camera.device-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.camera.device-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "android.hardware.camera.common-V1-ndk",
+                "android.hardware.camera.metadata-V1-ndk",
+                "android.hardware.graphics.common-V5-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.camera.provider-V1-ndk_mist",
+    stem: "android.hardware.camera.provider-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.camera.provider-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.camera.device-V1-ndk_mist",
+                "android.hardware.camera.common-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.gatekeeper-V1-ndk_mist",
+    stem: "android.hardware.gatekeeper-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.gatekeeper-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.security.keymint-V3-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.allocator-V2-ndk_mist",
+    stem: "android.hardware.graphics.allocator-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.graphics.common-V5-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.composer3-V3-ndk_mist",
+    stem: "android.hardware.graphics.composer3-V3-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.composer3-V3-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.media.audio.common.types-V2-ndk_mist",
+    stem: "android.media.audio.common.types-V2-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.media.audio.common.types-V2-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -690,7 +912,7 @@ cc_prebuilt_library_shared {
                 "libnativewindow",
                 "libc++_shared",
                 "libmpbase",
-                "libui",
+                "libui_mist",
                 "libarcsoft_beautyshot",
                 "libc++",
                 "libc",
@@ -801,7 +1023,7 @@ cc_prebuilt_library_shared {
                 "libcamximageformatutils",
                 "libchilog",
                 "libcom.qti.chinodeutils",
-                "libui",
+                "libui_mist",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.1",
                 "libdmabufheap",
@@ -809,13 +1031,13 @@ cc_prebuilt_library_shared {
                 "libgrallocutils",
                 "libmapperutils",
                 "libvndksupport",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
                 "libbinder_ndk",
                 "libdisplayconfig.qti",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libz",
                 "libc",
                 "libm",
@@ -1403,7 +1625,7 @@ cc_prebuilt_library_shared {
                 "libGLESv2",
                 "liblog",
                 "libnativewindow",
-                "libui",
+                "libui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -2763,20 +2985,20 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "android.hardware.camera.common-V1-ndk",
-                "android.hardware.camera.device-V1-ndk",
+                "android.hardware.camera.device-V1-ndk_mist",
                 "android.hardware.camera.metadata-V1-ndk",
-                "android.hardware.camera.provider-V1-ndk",
+                "android.hardware.camera.provider-V1-ndk_mist",
                 "android.hardware.common.fmq-V1-ndk",
                 "libbinder_ndk",
                 "libcamera_metadata",
                 "libcutils",
                 "libexif",
                 "libfmq",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libhardware",
                 "libhidlbase",
                 "liblog",
-                "libui",
+                "libui_mist",
                 "libutils",
                 "libc++",
                 "libc",
@@ -2810,9 +3032,9 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.camera.common@1.0",
                 "android.hardware.camera.common-V1-ndk",
-                "android.hardware.camera.device-V1-ndk",
+                "android.hardware.camera.device-V1-ndk_mist",
                 "android.hardware.camera.metadata-V1-ndk",
-                "android.hardware.camera.provider-V1-ndk",
+                "android.hardware.camera.provider-V1-ndk_mist",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
@@ -2820,10 +3042,10 @@ cc_prebuilt_library_shared {
                 "libtinyxml2",
                 "libcamera_metadata",
                 "libexif",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libhardware",
                 "libhidlbase",
-                "libui",
+                "libui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -2916,9 +3138,9 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@2.0",
                 "libbinder_ndk",
                 "libvndksupport",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libmapperutils",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "vendor.qti.hardware.display.mapper@4.0",
                 "android.hardware.graphics.mapper@4.0",
                 "libgralloc.qti",
@@ -3175,7 +3397,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth.audio@2.0-impl",
+    name: "android.hardware.bluetooth.audio@2.0-impl_mist",
+    stem: "android.hardware.bluetooth.audio@2.0-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -3189,7 +3412,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.audio.common@5.0",
                 "android.hardware.bluetooth.audio@2.0",
                 "libbase",
-                "libbluetooth_audio_session",
+                "libbluetooth_audio_session_mist",
                 "libcutils",
                 "libfmq",
                 "libhidlbase",
@@ -3226,7 +3449,7 @@ cc_prebuilt_library_shared {
                 "libbluetooth_audio_session_qti",
                 "libbluetooth_audio_session_aidl_qti",
                 "android.hardware.bluetooth.audio-impl-qti",
-                "libaudioserviceexampleimpl",
+                "libaudioserviceexampleimpl_mist",
                 "libaudioutils",
                 "libaudioaidlcommon",
                 "libbinder_ndk",
@@ -3387,7 +3610,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libgrallocutils",
                 "libgralloccore",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libsync",
                 "vendor.qti.hardware.display.mapper@3.0",
                 "vendor.qti.hardware.display.mapper@4.0",
@@ -3400,7 +3623,7 @@ cc_prebuilt_library_shared {
                 "libdmabufheap",
                 "vendor.qti.hardware.display.mapperextensions@1.2",
                 "vendor.qti.hardware.display.mapperextensions@1.3",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libgralloc.qti",
                 "libutilscallstack",
                 "libc++",
@@ -3555,7 +3778,7 @@ cc_prebuilt_library_shared {
                 "libcamxsettingsmanager",
                 "libqti_vndfwk_detect",
                 "libutils",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libbinder_ndk",
                 "libbitmlenginev2",
                 "libcamximageformatutils",
@@ -3572,7 +3795,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.1",
                 "libdisplayconfig.qti",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libc",
                 "libm",
                 "libdl",
@@ -3672,7 +3895,7 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "vendor.qti.hardware.display.color-V1-ndk",
                 "vendor.qti.hardware.display.postproc-V1-ndk",
-                "libgui",
+                "libgui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -3819,7 +4042,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libaudioaidlcommon",
-                "libaudioserviceexampleimpl",
+                "libaudioserviceexampleimpl_mist",
                 "android.hardware.audio.core-V2-ndk",
                 "libbase",
                 "libbinder_ndk",
@@ -3876,9 +4099,9 @@ cc_prebuilt_library_shared {
                 "android.media.audio.common.types-V3-ndk",
                 "android.hardware.audio.core-V2-ndk",
                 "android.hardware.audio.effect-V2-ndk",
-                "android.hardware.audio.core.sounddose-V1-ndk",
+                "android.hardware.audio.core.sounddose-V1-ndk_mist",
                 "libar-pal",
-                "libaudioserviceexampleimpl",
+                "libaudioserviceexampleimpl_mist",
                 "libaudioplatformconverter.qti",
                 "qti-audio-types-aidl-V1-ndk",
                 "libmemunreachable",
@@ -3945,7 +4168,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/hw/libqtigatekeeper.so",
             ],
             shared_libs: [
-                "android.hardware.gatekeeper-V1-ndk",
+                "android.hardware.gatekeeper-V1-ndk_mist",
                 "libhardware",
                 "libbinder_ndk",
                 "libbase",
@@ -3986,7 +4209,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbinder_ndk",
                 "android.hardware.soundtrigger3-V1-ndk",
-                "android.media.audio.common.types-V2-ndk",
+                "android.media.audio.common.types-V2-ndk_mist",
                 "libar-pal",
                 "libmisight",
                 "libc++",
@@ -4020,10 +4243,10 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libgrallocutils",
                 "libgralloccore",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libsync",
                 "libdmabufheap",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libvndksupport",
                 "libc++",
                 "libc",
@@ -4364,7 +4587,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@4.0",
                 "libbinder_ndk",
                 "libvndksupport",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libmapperutils",
                 "libc++",
                 "libc",
@@ -5142,6 +5365,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libaudio_aidl_conversion_common_ndk_mist",
+    stem: "libaudio_aidl_conversion_common_ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk.so",
+            ],
+            shared_libs: [
+                "android.media.audio.common.types-V3-ndk",
+                "android.hardware.audio.common-V3-ndk",
+                "liblog",
+                "libstagefright_foundation",
+                "libutils",
+                "libbase",
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libaudiocloudctrl",
     owner: "xiaomi",
     strip: {
@@ -5198,7 +5453,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libaudioserviceexampleimpl",
+    name: "libaudioserviceexampleimpl_mist",
+    stem: "libaudioserviceexampleimpl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5225,10 +5481,10 @@ cc_prebuilt_library_shared {
                 "libxml2",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "android.hardware.bluetooth.audio-impl",
-                "libaudio_aidl_conversion_common_ndk",
+                "android.hardware.bluetooth.audio-impl_mist",
+                "libaudio_aidl_conversion_common_ndk_mist",
                 "libaudioutils",
-                "libbluetooth_audio_session_aidl",
+                "libbluetooth_audio_session_aidl_mist",
                 "liblog",
                 "libmedia_helper",
                 "libmediautils_vendor",
@@ -5276,7 +5532,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbluetooth_audio_session",
+    name: "libbluetooth_audio_session_mist",
+    stem: "libbluetooth_audio_session",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5296,7 +5553,45 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "liblog",
                 "libutils",
-                "libbluetooth_audio_session_aidl",
+                "libbluetooth_audio_session_aidl_mist",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbluetooth_audio_session_aidl_mist",
+    stem: "libbluetooth_audio_session_aidl",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so",
+            ],
+            shared_libs: [
+                "android.hardware.bluetooth.audio-V4-ndk",
+                "libaconfig_storage_read_api_cc",
+                "android.hardware.bluetooth.audio@2.0",
+                "android.hardware.bluetooth.audio@2.1",
+                "libbase",
+                "libcutils",
+                "libbinder_ndk",
+                "libfmq",
+                "liblog",
+                "libhidlbase",
+                "libxml2",
+                "libflatbuffers-cpp",
+                "server_configurable_flags",
                 "libc++",
                 "libc",
                 "libm",
@@ -5458,7 +5753,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcamera2ndk_vendor",
+    name: "libcamera2ndk_vendor_mist",
+    stem: "libcamera2ndk_vendor",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5677,13 +5973,13 @@ cc_prebuilt_library_shared {
                 "libgrallocutils",
                 "libmapperutils",
                 "libvndksupport",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "android.hardware.graphics.allocator-V1-ndk",
                 "android.hardware.graphics.common@1.1",
                 "libbinder_ndk",
                 "libdisplayconfig.qti",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "vendor.qti.hardware.display.config-V2-ndk",
                 "libz",
                 "libc",
@@ -6144,7 +6440,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libbinder",
-                "libgui",
+                "libgui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6178,7 +6474,7 @@ cc_prebuilt_library_shared {
                 "libdisplayfeature",
                 "libhidltransport",
                 "libhidlbase",
-                "libgui",
+                "libgui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6671,7 +6967,7 @@ cc_prebuilt_library_shared {
                 "libGLESv3",
                 "libgrallocutils",
                 "libhidlbase",
-                "libui",
+                "libui_mist",
                 "libutils",
                 "liblog",
                 "libc++",
@@ -6701,7 +6997,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libhidlbase",
                 "libhardware",
                 "android.hardware.graphics.mapper@4.0",
@@ -6734,7 +7030,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libgrallocutils",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libgralloc.qti",
                 "libhidlbase",
                 "libion",
@@ -6743,6 +7039,35 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@2.1",
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.graphics.mapper@4.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgralloctypes_mist",
+    stem: "libgralloctypes",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgralloctypes.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.mapper@4.0",
+                "libhidlbase",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -6770,7 +7095,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libhidlbase",
                 "android.hardware.graphics.common@1.2",
                 "android.hardware.graphics.mapper@2.0",
@@ -6779,7 +7104,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.mapper@4.0",
                 "libbinder_ndk",
                 "libgralloc.qti",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -6809,6 +7134,51 @@ cc_prebuilt_library_shared {
                 "libz",
                 "libsync",
                 "libdmabufheap",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgui_mist",
+    stem: "libgui",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgui.so",
+            ],
+            shared_libs: [
+                "libvndksupport",
+                "libgralloctypes_mist",
+                "android.hardware.graphics.mapper@4.0",
+                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.bufferqueue@1.0",
+                "android.hardware.graphics.bufferqueue@2.0",
+                "android.hardware.graphics.common@1.1",
+                "android.hardware.graphics.common@1.2",
+                "android.hidl.token@1.0-utils",
+                "libbase",
+                "libcutils",
+                "libEGL",
+                "libhidlbase",
+                "liblog",
+                "libnativewindow",
+                "libsync",
+                "libui_mist",
+                "libutils",
+                "libbinder",
+                "libGLESv2",
                 "libc++",
                 "libc",
                 "libm",
@@ -7598,7 +7968,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libgrallocutils",
                 "libhidlbase",
                 "android.hardware.graphics.common@1.2",
@@ -7606,7 +7976,7 @@ cc_prebuilt_library_shared {
                 "libbinder_ndk",
                 "libgralloc.qti",
                 "libutilscallstack",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libvndksupport",
                 "libc++",
                 "libc",
@@ -7913,7 +8283,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbase",
                 "libbinder_ndk",
-                "libcamera2ndk_vendor",
+                "libcamera2ndk_vendor_mist",
                 "libcutils",
                 "libdmabufheap",
                 "libdumpstateutil",
@@ -7924,7 +8294,7 @@ cc_prebuilt_library_shared {
                 "libmediandk",
                 "libnativewindow",
                 "libstagefright_foundation",
-                "libui",
+                "libui_mist",
                 "libutils",
                 "libutilscallstack",
                 "android.hardware.biometrics.common-V4-ndk",
@@ -9346,7 +9716,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libhidlbase",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -11003,6 +11373,50 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libui_mist",
+    stem: "libui",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libui.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
+                "android.hardware.graphics.allocator@2.0",
+                "android.hardware.graphics.allocator@3.0",
+                "android.hardware.graphics.allocator@4.0",
+                "android.hardware.graphics.common@1.2",
+                "android.hardware.graphics.mapper@2.0",
+                "android.hardware.graphics.mapper@2.1",
+                "android.hardware.graphics.mapper@3.0",
+                "android.hardware.graphics.mapper@4.0",
+                "libbase",
+                "libbinder_ndk",
+                "libcutils",
+                "libgralloctypes_mist",
+                "libhidlbase",
+                "libsync",
+                "libutils",
+                "liblog",
+                "libvndksupport",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libvideomode",
     owner: "xiaomi",
     strip: {
@@ -12114,7 +12528,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libbundleaidl",
+    name: "libbundleaidl_mist",
+    stem: "libbundleaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12135,7 +12550,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "android.hardware.common-V2-ndk",
                 "android.hardware.common.fmq-V1-ndk",
-                "libaudio_aidl_conversion_common_ndk",
+                "libaudio_aidl_conversion_common_ndk_mist",
                 "libaudioutils",
                 "liblog",
                 "libstagefright_foundation",
@@ -12209,7 +12624,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdownmixaidl",
+    name: "libdownmixaidl_mist",
+    stem: "libdownmixaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12246,7 +12662,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdynamicsprocessingaidl",
+    name: "libdynamicsprocessingaidl_mist",
+    stem: "libdynamicsprocessingaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12398,7 +12815,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libloudnessenhanceraidl",
+    name: "libloudnessenhanceraidl_mist",
+    stem: "libloudnessenhanceraidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12579,7 +12997,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libreverbaidl",
+    name: "libreverbaidl_mist",
+    stem: "libreverbaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12670,7 +13089,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libvisualizeraidl",
+    name: "libvisualizeraidl_mist",
+    stem: "libvisualizeraidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13130,13 +13550,13 @@ cc_prebuilt_library_shared {
                 "libbase",
                 "libfmq",
                 "libbinder_ndk",
-                "libui",
+                "libui_mist",
                 "android.hardware.camera.common-V1-ndk",
-                "android.hardware.camera.common-V2-ndk",
+                "android.hardware.camera.common-V2-ndk_mist",
                 "vendor.qti.hardware.camera.postproc-V1-ndk",
                 "camx.device-impl",
-                "android.hardware.camera.device-V1-ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.camera.device-V1-ndk_mist",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "android.hardware.graphics.mapper@2.0",
                 "android.hardware.graphics.mapper@3.0",
                 "android.hardware.graphics.mapper@4.0",
@@ -13151,7 +13571,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.graphics.common@1.1",
                 "libdisplayconfig.qti",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "android.hardware.graphics.allocator@4.0",
                 "libz",
                 "libc",
@@ -13380,7 +13800,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.graphics.composer3-V3-ndk",
+                "android.hardware.graphics.composer3-V3-ndk_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -15649,7 +16069,7 @@ cc_prebuilt_binary {
                 "libutils",
                 "libbinder",
                 "libdisplayfeatureservice",
-                "libgui",
+                "libgui_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -16310,9 +16730,9 @@ cc_prebuilt_binary {
                 "libfmq",
                 "android.hardware.camera.common@1.0",
                 "android.hardware.camera.common-V1-ndk",
-                "android.hardware.camera.device-V1-ndk",
+                "android.hardware.camera.device-V1-ndk_mist",
                 "android.hardware.camera.metadata-V1-ndk",
-                "android.hardware.camera.provider-V1-ndk",
+                "android.hardware.camera.provider-V1-ndk_mist",
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
@@ -16321,10 +16741,10 @@ cc_prebuilt_binary {
                 "libcamera_metadata",
                 "libcutils",
                 "libexif",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libhidlbase",
                 "liblog",
-                "libui",
+                "libui_mist",
                 "libutils",
                 "libc++",
                 "libc",
@@ -16360,7 +16780,7 @@ cc_prebuilt_binary {
                 "libgrallocutils",
                 "libmapperutils",
                 "libgralloccore",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "vendor.qti.hardware.display.mapper@3.0",
                 "vendor.qti.hardware.display.mapper@4.0",
                 "android.hardware.graphics.mapper@4.0",
@@ -16371,7 +16791,7 @@ cc_prebuilt_binary {
                 "libdmabufheap",
                 "vendor.qti.hardware.display.mapperextensions@1.2",
                 "vendor.qti.hardware.display.mapperextensions@1.3",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libjsoncpp",
                 "libgralloc.qti",
                 "libutilscallstack",
@@ -16449,15 +16869,15 @@ cc_prebuilt_binary {
                 "libqservice",
                 "libdisplaydebug",
                 "libsdmutils",
-                "libui",
+                "libui_mist",
                 "libgpu_tonemapper",
                 "libEGL",
                 "libGLESv2",
                 "libGLESv3",
-                "android.hardware.graphics.composer3-V3-ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.composer3-V3-ndk_mist",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libgralloc.qti",
-                "libgralloctypes",
+                "libgralloctypes_mist",
                 "libdisplayconfig.qti",
                 "libdrm",
                 "libbinder_ndk",
@@ -17913,7 +18333,7 @@ cc_prebuilt_binary {
             shared_libs: [
                 "libprotobuf-cpp-lite-21.12-vendorcompat",
                 "android.hardware.graphics.common-V5-ndk",
-                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libutils",
                 "liblog",
                 "libcutils",
@@ -17925,7 +18345,7 @@ cc_prebuilt_binary {
                 "libsensorslog",
                 "libbinder_ndk",
                 "libssc",
-                "libui",
+                "libui_mist",
                 "vendor.xiaomi.sensor.citsensorservice-V1-ndk",
                 "android.frameworks.sensorservice-V1-ndk_mist",
                 "android.hardware.sensors-V2-ndk",

@@ -998,7 +998,15 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     7816-3-T1 \
     android.frameworks.sensorservice-V1-ndk_mist \
-    android.hardware.bluetooth.audio-impl \
+    android.hardware.audio.core.sounddose-V1-ndk_mist \
+    android.hardware.bluetooth.audio-impl_mist \
+    android.hardware.camera.common-V2-ndk_mist \
+    android.hardware.camera.device-V1-ndk_mist \
+    android.hardware.camera.provider-V1-ndk_mist \
+    android.hardware.gatekeeper-V1-ndk_mist \
+    android.hardware.graphics.allocator-V2-ndk_mist \
+    android.hardware.graphics.composer3-V3-ndk_mist \
+    android.media.audio.common.types-V2-ndk_mist \
     com.qti.ois.bu63169gwz \
     com.qti.sensor.p19_aac_gc08a8_front_i \
     com.qti.sensor.p19_aac_ov50d40_main_ii \
@@ -1088,7 +1096,7 @@ PRODUCT_PACKAGES += \
     libq3dtools_esx \
     anc.hal \
     android.hardware.bluetooth.audio-impl-qti \
-    android.hardware.bluetooth.audio@2.0-impl \
+    android.hardware.bluetooth.audio@2.0-impl_mist \
     android.hardware.bluetooth.audio_sw \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@aidl-impl-qti \
@@ -1146,17 +1154,19 @@ PRODUCT_PACKAGES += \
     libar-gsl \
     libar-pal \
     libarcsoft_beautyshot \
+    libaudio_aidl_conversion_common_ndk_mist \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
-    libaudioserviceexampleimpl \
+    libaudioserviceexampleimpl_mist \
     libbitmlenginev2 \
-    libbluetooth_audio_session \
+    libbluetooth_audio_session_mist \
+    libbluetooth_audio_session_aidl_mist \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
-    libcamera2ndk_vendor \
+    libcamera2ndk_vendor_mist \
     libcamxcommonutils \
     libcamxfacialfeatures \
     libcamxfdalgo \
@@ -1198,8 +1208,10 @@ PRODUCT_PACKAGES += \
     libgpu_tonemapper \
     libgralloc.qti \
     libgralloccore \
+    libgralloctypes_mist \
     libgrallocutils \
     libgsl \
+    libgui_mist \
     libhdr10plus \
     libhdrmode \
     libhidparser \
@@ -1340,6 +1352,7 @@ PRODUCT_PACKAGES += \
     libtms_log_record \
     libtms_seimpl_tee \
     libtruetone \
+    libui_mist \
     libvideomode \
     libvmmem \
     libwifi-hal \
@@ -1375,24 +1388,24 @@ PRODUCT_PACKAGES += \
     qtiril-utils \
     qtiwakelock \
     libaudiopreprocessing \
-    libbundleaidl \
+    libbundleaidl_mist \
     libbundlewrapper \
     libdownmix \
-    libdownmixaidl \
-    libdynamicsprocessingaidl \
+    libdownmixaidl_mist \
+    libdynamicsprocessingaidl_mist \
     libdynproc \
     libeffectproxy \
     libhapticgenerator \
     libldnhncr \
-    libloudnessenhanceraidl \
+    libloudnessenhanceraidl_mist \
     libmisoundfx_aidl \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
-    libreverbaidl \
+    libreverbaidl_mist \
     libreverbwrapper \
     libvisualizer \
-    libvisualizeraidl \
+    libvisualizeraidl_mist \
     libvolumelistener \
     tms-cos-dl-common \
     tms-cos-dl-ree \
