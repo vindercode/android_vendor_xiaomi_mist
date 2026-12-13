@@ -1497,11 +1497,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-service-qti.xml \
     android.hardware.radio.config.xml \
     android.hardware.security.keymint-service-qti.xml \
-    android.hardware.thermal-service.qti.xml \
-    android.hardware.usb-service.qti.xml \
-    android.hardware.usb.gadget-service.qti.xml \
     audioeffectservice_qti.xml \
-    bluetooth_audio.xml \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
     c2_manifest_vendor.xml \
@@ -1513,8 +1509,6 @@ PRODUCT_PACKAGES += \
     manifest_audiocorehal_default.xml \
     manifest_btaudiocoreservices_qti.xml \
     mapper.qti.xml \
-    memtrack_qti.xml \
-    power.xml \
     soundtrigger.qti.xml \
     vendor-qti-hardware-sensorscalibrate.xml \
     vendor.qti.camera.postproc-impl.xml \
@@ -1526,7 +1520,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qseecom@1.0-service.xml \
     vendor.qti.hardware.qteeconnector@1.0-service.xml \
     vendor.qti.hardware.radio.qtiradioconfig.xml \
-    vendor.qti.hardware.vibrator.service.xml \
     vendor.qti.ims.factoryaidlservice.xml \
     vendor.qti.ims.imscmaidlservice.xml \
     vendor.qti.ims.uceaidlservice.xml \
