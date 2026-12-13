@@ -61,12 +61,12 @@
 <!-- IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.                                        -->
 <audio_effects_conf version="2.0" xmlns="http://schemas.android.com/audio/audio_effects_conf/v2_0">
     <libraries>
-        <library name="bundle" path="libbundleaidl.so"/>
-        <library name="reverb" path="libreverbaidl.so"/>
-        <library name="downmix" path="libdownmixaidl.so"/>
-        <library name="loudness_enhancer" path="libloudnessenhanceraidl.so"/>
-        <library name="dynamics_processing" path="libdynamicsprocessingaidl.so"/>
-        <library name="visualizer_sw" path="libvisualizeraidl.so"/>
+        <library name="bundle" path="libbundleaidl_mist.so"/>
+        <library name="reverb" path="libreverbaidl_mist.so"/>
+        <library name="downmix" path="libdownmixaidl_mist.so"/>
+        <library name="loudness_enhancer" path="libloudnessenhanceraidl_mist.so"/>
+        <library name="dynamics_processing" path="libdynamicsprocessingaidl_mist.so"/>
+        <library name="visualizer_sw" path="libvisualizeraidl_mist.so"/>
         <library name="visualizer_hw" path="libqcomvisualizer.so"/>
         <library name="proxy" path="libeffectproxy.so"/>
         <library name="offload_bundle" path="libqcompostprocbundle.so"/>

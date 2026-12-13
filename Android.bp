@@ -47,7 +47,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.frameworks.sensorservice-V1-ndk_mist",
-    stem: "android.frameworks.sensorservice-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -55,7 +54,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk.so",
+                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -75,7 +74,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.audio.core.sounddose-V1-ndk_mist",
-    stem: "android.hardware.audio.core.sounddose-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -83,7 +81,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.audio.core.sounddose-V1-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.audio.core.sounddose-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -102,7 +100,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.bluetooth.audio-impl_mist",
-    stem: "android.hardware.bluetooth.audio-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -110,7 +107,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl.so",
+                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V4-ndk",
@@ -134,7 +131,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.camera.common-V2-ndk_mist",
-    stem: "android.hardware.camera.common-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -142,7 +138,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.camera.common-V2-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -160,7 +156,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.camera.device-V1-ndk_mist",
-    stem: "android.hardware.camera.device-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -168,7 +163,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.camera.device-V1-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.camera.device-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -191,7 +186,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.camera.provider-V1-ndk_mist",
-    stem: "android.hardware.camera.provider-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -199,7 +193,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.camera.provider-V1-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.camera.provider-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -219,7 +213,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.gatekeeper-V1-ndk_mist",
-    stem: "android.hardware.gatekeeper-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -227,7 +220,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.gatekeeper-V1-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.gatekeeper-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -273,7 +266,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.graphics.composer3-V3-ndk_mist",
-    stem: "android.hardware.graphics.composer3-V3-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -281,7 +273,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.graphics.composer3-V3-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.graphics.composer3-V3-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -3396,7 +3388,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.bluetooth.audio@2.0-impl_mist",
-    stem: "android.hardware.bluetooth.audio@2.0-impl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -3404,7 +3395,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so",
+                "proprietary/vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -5364,7 +5355,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libaudio_aidl_conversion_common_ndk_mist",
-    stem: "libaudio_aidl_conversion_common_ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5372,7 +5362,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk.so",
+                "proprietary/vendor/lib64/libaudio_aidl_conversion_common_ndk_mist.so",
             ],
             shared_libs: [
                 "android.media.audio.common.types-V3-ndk",
@@ -5452,7 +5442,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libaudioserviceexampleimpl_mist",
-    stem: "libaudioserviceexampleimpl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5460,7 +5449,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libaudioserviceexampleimpl.so",
+                "proprietary/vendor/lib64/libaudioserviceexampleimpl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.bluetooth.audio-V4-ndk",
@@ -5750,7 +5739,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libcamera2ndk_vendor_mist",
-    stem: "libcamera2ndk_vendor",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -5758,7 +5746,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcamera2ndk_vendor.so",
+                "proprietary/vendor/lib64/libcamera2ndk_vendor_mist.so",
             ],
             shared_libs: [
                 "android.frameworks.cameraservice.common-V1-ndk",
@@ -7120,7 +7108,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libgui_mist",
-    stem: "libgui",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7128,7 +7115,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libgui.so",
+                "proprietary/vendor/lib64/libgui_mist.so",
             ],
             shared_libs: [
                 "libvndksupport",
@@ -10785,7 +10772,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsensorndkbridge_mist",
-    stem: "libsensorndkbridge",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -10793,7 +10779,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libsensorndkbridge.so",
+                "proprietary/vendor/lib64/libsensorndkbridge_mist.so",
             ],
             shared_libs: [
                 "libbase",
@@ -12449,7 +12435,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libbundleaidl_mist",
-    stem: "libbundleaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12457,7 +12442,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libbundleaidl.so",
+                "proprietary/vendor/lib64/soundfx/libbundleaidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -12545,7 +12530,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdownmixaidl_mist",
-    stem: "libdownmixaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12553,7 +12537,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libdownmixaidl.so",
+                "proprietary/vendor/lib64/soundfx/libdownmixaidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -12583,7 +12567,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdynamicsprocessingaidl_mist",
-    stem: "libdynamicsprocessingaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12591,7 +12574,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libdynamicsprocessingaidl.so",
+                "proprietary/vendor/lib64/soundfx/libdynamicsprocessingaidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -12736,7 +12719,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libloudnessenhanceraidl_mist",
-    stem: "libloudnessenhanceraidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12744,7 +12726,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libloudnessenhanceraidl.so",
+                "proprietary/vendor/lib64/soundfx/libloudnessenhanceraidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -12918,7 +12900,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libreverbaidl_mist",
-    stem: "libreverbaidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -12926,7 +12907,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libreverbaidl.so",
+                "proprietary/vendor/lib64/soundfx/libreverbaidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -13010,7 +12991,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libvisualizeraidl_mist",
-    stem: "libvisualizeraidl",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13018,7 +12998,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/soundfx/libvisualizeraidl.so",
+                "proprietary/vendor/lib64/soundfx/libvisualizeraidl_mist.so",
             ],
             shared_libs: [
                 "android.hardware.audio.effect-V2-ndk",
@@ -13684,7 +13664,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.color-V1-ndk_mist",
-    stem: "vendor.qti.hardware.display.color-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13692,7 +13671,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.color-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.color-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13710,7 +13689,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.composer3-V1-ndk_mist",
-    stem: "vendor.qti.hardware.display.composer3-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13718,7 +13696,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.composer3-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.composer3-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13737,7 +13715,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.config-V1-ndk_mist",
-    stem: "vendor.qti.hardware.display.config-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13745,7 +13722,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13764,7 +13741,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.config-V2-ndk_mist",
-    stem: "vendor.qti.hardware.display.config-V2-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13772,7 +13748,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V2-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V2-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13791,7 +13767,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.config-V5-ndk_mist",
-    stem: "vendor.qti.hardware.display.config-V5-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13799,7 +13774,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V5-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V5-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13818,7 +13793,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.config-V7-ndk_mist",
-    stem: "vendor.qti.hardware.display.config-V7-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13826,7 +13800,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V7-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.config-V7-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13845,7 +13819,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.demura-V1-ndk_mist",
-    stem: "vendor.qti.hardware.display.demura-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13853,7 +13826,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.demura-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.demura-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -13871,7 +13844,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.display.postproc-V1-ndk_mist",
-    stem: "vendor.qti.hardware.display.postproc-V1-ndk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -13879,7 +13851,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.display.postproc-V1-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.display.postproc-V1-ndk_mist.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -16352,12 +16324,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.sensors-service.multihal_mist",
-    stem: "android.hardware.sensors-service.multihal",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.sensors-service.multihal",
+                "proprietary/vendor/bin/hw/android.hardware.sensors-service.multihal_mist",
             ],
             shared_libs: [
                 "android.hardware.sensors@2.0-ScopedWakelock",
@@ -16390,12 +16361,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.thermal-service.qti_mist",
-    stem: "android.hardware.thermal-service.qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.thermal-service.qti",
+                "proprietary/vendor/bin/hw/android.hardware.thermal-service.qti_mist",
             ],
             shared_libs: [
                 "libbase",
@@ -16423,12 +16393,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.usb-service.qti_mist",
-    stem: "android.hardware.usb-service.qti",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.usb-service.qti",
+                "proprietary/vendor/bin/hw/android.hardware.usb-service.qti_mist",
             ],
             shared_libs: [
                 "android.hardware.usb-V1-ndk",
@@ -16487,12 +16456,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.wifi-service_mist",
-    stem: "android.hardware.wifi-service",
     owner: "xiaomi",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.wifi-service",
+                "proprietary/vendor/bin/hw/android.hardware.wifi-service_mist",
             ],
             shared_libs: [
                 "libbase",
