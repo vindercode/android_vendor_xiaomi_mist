@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright (C) 2015-2021 The Linux Foundation. All rights reserved.
+     Not a contribution.
+     Copyright (C) 2012 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<Included>
+    <Decoders>
+        <MediaCodec name="OMX.google.opus.decoder" type="audio/opus" update="true" rank="100"/>
+        <!-- SimpleOMXComponet based software decoder-->
+        <MediaCodec name="c2.android.iamf.decoder" type="audio/iamf" update="true" minsdk="36" variant="slow-cpu">
+            <!-- IAMF v1.0 (Simple and Base profiles) support up to 18 input channels.
+                 See https://aomediacodec.github.io/iamf/v1.0.0-errata.html#syntax-layout. -->
+            <Limit name="channel-count" max="18" />
+            <!-- The decoder currently supports Opus and PCM which are limited to 48k and
+                 16, 32, 44.1, 48, and 96k, respectively, by the IAMF spec.
+                 This will need to be updated when AAC and FLAC are added. -->
+            <Limit name="sample-rate" ranges="16000,32000,44100,48000,96000" />
+            <!-- Permissive bitrate range, representing the max range of FLAC, the
+                 widest range of the IAMF encoding types. -->
+            <Limit name="bitrate" range="1-21000000" />
+            <Attribute name="software-codec" />
+        </MediaCodec>
+    </Decoders>
+</Included>

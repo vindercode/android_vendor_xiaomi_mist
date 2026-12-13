@@ -1,0 +1,96 @@
+file	license
+proprietary/odm/etc/audio_policy_engine_configuration_mi.xml	Apache-2.0
+proprietary/odm/etc/audio_policy_engine_default_stream_volumes.xml	Apache-2.0
+proprietary/odm/etc/audio_policy_engine_product_strategies.xml	Apache-2.0
+proprietary/odm/etc/audio_policy_engine_stream_volumes_mi.xml	Apache-2.0
+proprietary/vendor/bin/init.qcrild.sh	Embedded BSD grant
+proprietary/vendor/bin/init.qti.display_boot.sh	BSD-3-Clause-Clear
+proprietary/vendor/etc/HapticsPolicy.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/audio_module_config_primary.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrot/audio_effects.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/audio_effects_config.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/sku_parrot/mixer_paths_parrot_idp.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/mixer_paths_parrot_idp_sku1.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/mixer_paths_parrot_qrd.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/mixer_paths_parrot_qrd_sku1.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/resourcemanager_parrot_idp.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/resourcemanager_parrot_idp_sku1.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/resourcemanager_parrot_qrd.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/resourcemanager_parrot_qrd_sku1.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot/resourcemanager_upd.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrot_qssi/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/sku_parrotlite/audio_effects.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrotlite/audio_effects_config.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrotlite/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/sku_parrotlite/mixer_paths_parrotlite_idp.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/mixer_paths_parrotlite_idp_sku1.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/mixer_paths_parrotlite_qrd.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/mixer_paths_parrotlite_qrd_sku1.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/resourcemanager_parrotlite_idp.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/resourcemanager_parrotlite_idp_sku1.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/resourcemanager_parrotlite_qrd.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/resourcemanager_parrotlite_qrd_sku1.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_parrotlite/resourcemanager_upd.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_parrotlite_qssi/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/sku_ravelin/audio_effects.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_ravelin/audio_effects_config.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_ravelin/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_idp.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_idp_wsahac.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_qrd.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_idp.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_idp_wsahac.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_qrd.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio/sku_ravelin/resourcemanager_upd.xml	Embedded BSD grant
+proprietary/vendor/etc/audio/sku_ravelin_qssi/audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/audio/vendor_audio_interfaces.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/audio_policy_volumes.xml	Apache-2.0
+proprietary/vendor/etc/backend_conf.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/card-defs.xml	Embedded BSD grant
+proprietary/vendor/etc/default_volume_tables.xml	Apache-2.0
+proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_Sharp_2k_cmd_mode_qsync_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_Sharp_2k_video_mode_qsync_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_Sharp_4k_cmd_mode_dsc_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_Sharp_4k_video_mode_dsc_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_Sharp_qhd_cmd_mode_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_ft8726_fhd_plus_120Hz_Video_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_ft8726_lcd_video_mode_dsi_focaltech_panel_with_DSC.json	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_nt36672e_lcd_video_mode_dsi_novatek_panel_with_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_nt36672e_lcd_video_mode_dsi_novatek_panel_without_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.json	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.json	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.json	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.json	BSD-3-Clause-Clear
+proprietary/vendor/etc/display/qdcm_calib_data_sharp_1080p_cmd_mode_dsi_panel.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_panel_with_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.json	Embedded BSD grant
+proprietary/vendor/etc/display/sdm_display_resolution_extn.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/displayconfig/display_id_4630946716506123905.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/displayconfig/display_id_4630946916234099603.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/displayconfig/display_id_4630947039571902851.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/excluded-input-devices.xml	Embedded BSD grant
+proprietary/vendor/etc/init/android.hardware.thermal-service.qti.rc	BSD-3-Clause-Clear
+proprietary/vendor/etc/init/android.hardware.usb-service.qti.rc	BSD-3-Clause-Clear
+proprietary/vendor/etc/init/android.hardware.usb.gadget-service.qti.rc	BSD-3-Clause-Clear
+proprietary/vendor/etc/init/init.qti.display_boot.rc	Embedded BSD grant
+proprietary/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc	Embedded BSD grant
+proprietary/vendor/etc/init/vendor.qti.hardware.lights.service.rc	Apache-2.0
+proprietary/vendor/etc/media_codecs_c2_audio.xml	Apache-2.0
+proprietary/vendor/etc/media_codecs_vendor_audio.xml	Apache-2.0
+proprietary/vendor/etc/media_profiles.xml	Apache-2.0
+proprietary/vendor/etc/microphone_characteristics.xml	Embedded BSD grant
+proprietary/vendor/etc/powerhint.xml	BSD-3-Clause-Clear
+proprietary/vendor/etc/r_submix_audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/stub_audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/usb_audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/usecaseKvManager.xml	Embedded BSD grant
+proprietary/vendor/etc/wifi/icm.conf	Embedded BSD grant
+proprietary/vendor/etc/wifi/vendor_cmd.xml	Embedded BSD grant
