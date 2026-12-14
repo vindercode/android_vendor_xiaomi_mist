@@ -1136,6 +1136,8 @@ PRODUCT_PACKAGES += \
     libQtiRilLoadable \
     libSNPE \
     libadreno_utils \
+    libadsp_default_listener \
+    libadsprpc \
     libagmclient \
     libanc_night \
     libanc_single_rt_bokeh \
@@ -1175,6 +1177,7 @@ PRODUCT_PACKAGES += \
     libconfigdb \
     libdataitems \
     libdiag \
+    libdigital-dimming \
     libdisplayconfig.qti \
     libdisplaydebug \
     libdisplayfeature \
@@ -1324,6 +1327,7 @@ PRODUCT_PACKAGES += \
     libsensorndkbridge_mist \
     libsensorslog \
     libshsc \
+    libsnapdragoncolor-manager \
     libsnsapi \
     libsoc_helper \
     libsre \
@@ -1422,6 +1426,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.config-V7-ndk_mist \
     vendor.qti.hardware.display.demura-V1-ndk_mist \
     vendor.qti.hardware.display.postproc-V1-ndk_mist \
+    vendor.qti.hardware.display.snapalloc-impl \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.fm-V1-ndk \
