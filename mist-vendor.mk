@@ -998,6 +998,7 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider-V1-ndk_mist \
     android.hardware.gatekeeper-V1-ndk_mist \
     android.hardware.graphics.allocator-V2-ndk_mist \
+    android.hardware.graphics.common-V5-ndk_mist \
     android.hardware.graphics.composer3-V3-ndk_mist \
     android.media.audio.common.types-V2-ndk_mist \
     com.qti.ois.bu63169gwz \

@@ -171,7 +171,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.camera.common-V1-ndk",
                 "android.hardware.camera.metadata-V1-ndk",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -251,7 +251,33 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "android.hardware.common-V2-ndk",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.graphics.common-V5-ndk_mist",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.graphics.common-V5-ndk_mist.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -277,7 +303,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "android.hardware.common-V2-ndk",
                 "libc++",
                 "libc",
@@ -7500,7 +7526,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgralloctypes_mist.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "android.hardware.graphics.mapper@4.0",
                 "libhidlbase",
                 "liblog",
@@ -7597,7 +7623,7 @@ cc_prebuilt_library_shared {
                 "libvndksupport",
                 "libgralloctypes_mist",
                 "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "android.hardware.graphics.bufferqueue@1.0",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.graphics.common@1.1",
@@ -9966,7 +9992,7 @@ cc_prebuilt_library_shared {
                 "libqcodec2_platform",
                 "libqcodec2_basecodec",
                 "qti.video.utils.videobufferlayout",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -12170,7 +12196,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libui_mist.so",
             ],
             shared_libs: [
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "android.hardware.graphics.allocator-V2-ndk_mist",
                 "android.hardware.graphics.allocator@2.0",
                 "android.hardware.graphics.allocator@3.0",
@@ -19104,7 +19130,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "libprotobuf-cpp-lite-21.12-vendorcompat",
-                "android.hardware.graphics.common-V5-ndk",
+                "android.hardware.graphics.common-V5-ndk_mist",
                 "android.hardware.graphics.allocator-V2-ndk_mist",
                 "libutils",
                 "liblog",
