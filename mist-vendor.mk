@@ -713,6 +713,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm64.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm64.policy \
+    vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
+    vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/qcrilnr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qcrilnr@2.0.policy \
+    vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/qspm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qspm.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_aod.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_aod.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_default_sensors.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_dynamic_sensors.json \
@@ -1075,6 +1078,8 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
+    com.qti.settings.clarence \
+    com.qti.settings.netrani \
     com.qti.stats.common \
     com.qualcomm.qti.dpm.api@1.0 \
     eglSubDriverAndroid \
@@ -1127,6 +1132,7 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     libATFWD \
     libFaceUnlock \
+    libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
@@ -1135,12 +1141,15 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libQSEEComAPI \
     libQTEEConnector_listener \
+    libQTEEConnector_vendor \
     libQtiRilLoadable \
     libSNPE \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
+    libagm \
     libagmclient \
+    libagmipcservice \
     libanc_night \
     libanc_single_rt_bokeh \
     libar-acdb \
@@ -1148,7 +1157,9 @@ PRODUCT_PACKAGES += \
     libar-gsl \
     libar-pal \
     libarcsoft_beautyshot \
+    libats \
     libaudio_aidl_conversion_common_ndk_mist \
+    libaudio_log_utils \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl_mist \
@@ -1163,6 +1174,7 @@ PRODUCT_PACKAGES += \
     libc++_shared \
     libcamera2ndk_vendor_mist \
     libcamxcommonutils \
+    libcamxexternalformatutils \
     libcamxfacialfeatures \
     libcamxfdalgo \
     libcamxfdengine \
@@ -1236,6 +1248,7 @@ PRODUCT_PACKAGES += \
     liblx-osal \
     libmapperutils \
     libmdmdetect \
+    libmemutils \
     libmi-stc-HW-modulate \
     libmiBrightness \
     libmiSensorCtrl \
@@ -1283,6 +1296,12 @@ PRODUCT_PACKAGES += \
     libqcc_sdk \
     libqcci_legacy \
     libqcmaputils \
+    libqcodec2_base \
+    libqcodec2_basecodec \
+    libqcodec2_core \
+    libqcodec2_hooks \
+    libqcodec2_platform \
+    libqcodec2_utils \
     libqcrilNr \
     libqcrilNrFramework \
     libqcrilNrLogger \
@@ -1302,6 +1321,7 @@ PRODUCT_PACKAGES += \
     libqmi_legacy \
     libqmiservices \
     libqrtr \
+    libqrtrclient \
     libqservice \
     libqspm-mem-utils-vendor \
     libqti-perfd-client \
@@ -1353,6 +1373,7 @@ PRODUCT_PACKAGES += \
     libtruetone \
     libui_mist \
     libvideomode \
+    libvideotxr \
     libvmmem \
     libwifi-hal \
     libwifiobserver \
@@ -1383,6 +1404,7 @@ PRODUCT_PACKAGES += \
     qcrilNr_aidl_common \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
+    qti.video.utils.videobufferlayout \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
