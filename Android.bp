@@ -3340,7 +3340,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "liblog",
                 "libQSEEComAPI",
-                "libdmabufheap",
+                "libdmabufheap_mist",
                 "libc++",
                 "libc",
                 "libm",
@@ -5470,12 +5470,42 @@ cc_prebuilt_library_shared {
                 "android.hardware.common.fmq-V1-ndk",
                 "android.hardware.bluetooth.audio-impl_mist",
                 "libaudio_aidl_conversion_common_ndk_mist",
-                "libaudioutils",
+                "libaudioutils_mist",
                 "libbluetooth_audio_session_aidl_mist",
                 "liblog",
                 "libmedia_helper",
                 "libmediautils_vendor",
                 "libstagefright_foundation",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioutils_mist",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudioutils_mist.so",
+            ],
+            shared_libs: [
+                "libaconfig_storage_read_api_cc",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "server_configurable_flags",
+                "libspeexresampler",
                 "libc++",
                 "libc",
                 "libm",
@@ -6441,6 +6471,31 @@ cc_prebuilt_library_shared {
                 "libmiXmlParser",
                 "android.frameworks.sensorservice@1.0",
                 "libmi-stc-HW-modulate",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdmabufheap_mist",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libdmabufheap_mist.so",
+            ],
+            shared_libs: [
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",

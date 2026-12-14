@@ -1148,6 +1148,7 @@ PRODUCT_PACKAGES += \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl_mist \
+    libaudioutils_mist \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_mist \
     libbluetooth_audio_session_aidl_qti \
@@ -1179,6 +1180,7 @@ PRODUCT_PACKAGES += \
     libdisplayfeature \
     libdisplayfeatureservice \
     libdither \
+    libdmabufheap_mist \
     libdrmfs \
     libdrmutils \
     libdsi_netctrl \
