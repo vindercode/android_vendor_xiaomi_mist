@@ -1127,6 +1127,8 @@ PRODUCT_PACKAGES += \
     lib-imscommon \
     lib-imsdcservice \
     lib-imsdpl \
+    lib-imsrcsservice \
+    lib-imsservice \
     lib-imsvtcore \
     lib-rtpcommon \
     lib-rtpcore \
@@ -1197,6 +1199,8 @@ PRODUCT_PACKAGES += \
     libdisplaydebug \
     libdisplayfeature \
     libdisplayfeatureservice \
+    libdisplayqos \
+    libdisplayskuutils \
     libdither \
     libdmabufheap_mist \
     libdrmfs \
@@ -1213,6 +1217,7 @@ PRODUCT_PACKAGES += \
     libflatmode \
     libfpsmonitor \
     libgf_hal \
+    libgnss \
     libgps.utils \
     libgpu_tonemapper \
     libgralloc.qti \
@@ -1227,6 +1232,7 @@ PRODUCT_PACKAGES += \
     libhistogram \
     libhistprocess \
     libidl \
+    libintervmipc \
     libipanat \
     libizat_client_api \
     libizat_core \
@@ -1235,6 +1241,7 @@ PRODUCT_PACKAGES += \
     libkeymasterutils \
     libkeystore-engine-wifi-hidl \
     liblbs_core \
+    liblearningmodule \
     libllvm-glnext \
     libloc_api_v02 \
     libloc_base_util \
@@ -1242,6 +1249,8 @@ PRODUCT_PACKAGES += \
     libloc_mq_client \
     libloc_util \
     liblocation_api \
+    liblocationservice \
+    liblocationservice_glue \
     liblocdiagiface \
     liblowi_client \
     liblowi_common \
@@ -1249,6 +1258,7 @@ PRODUCT_PACKAGES += \
     liblx-osal \
     libmapperutils \
     libmdmdetect \
+    libmemperfd \
     libmemutils \
     libmi-stc-HW-modulate \
     libmiBrightness \
@@ -1292,6 +1302,12 @@ PRODUCT_PACKAGES += \
     libperipheral_client \
     libpichdralgo \
     libq-perflog \
+    libqc2audio_base \
+    libqc2audio_basecodec \
+    libqc2audio_core \
+    libqc2audio_hooks \
+    libqc2audio_platform \
+    libqc2audio_utils \
     libqcbor \
     libqcc_file_agent \
     libqcc_sdk \
@@ -1303,6 +1319,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_hooks \
     libqcodec2_platform \
     libqcodec2_utils \
+    libqcodec2_v4l2codec \
     libqcrilNr \
     libqcrilNrFramework \
     libqcrilNrLogger \
@@ -1327,6 +1344,8 @@ PRODUCT_PACKAGES += \
     libqspm-mem-utils-vendor \
     libqti-perfd-client \
     libqti-perfd \
+    libqti-perfextn-intf \
+    libqti-qesdk-secure \
     libqti-s3tf \
     libqti-scenariod \
     libqti-util \
@@ -1348,6 +1367,7 @@ PRODUCT_PACKAGES += \
     libsdm-disp-vndapis \
     libsdmcore \
     libsdmdal \
+    libsdmextension \
     libsdmutils \
     libsdr2hdr \
     libseclog \
@@ -1364,6 +1384,7 @@ PRODUCT_PACKAGES += \
     libsynx \
     libsys_info_cache \
     libsystem_health_mon2 \
+    libtestutils \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
@@ -1375,12 +1396,15 @@ PRODUCT_PACKAGES += \
     libui_mist \
     libvideomode \
     libvideotxr \
+    libvmfilexfer \
     libvmmem \
+    libwifi-hal-ctrl \
     libwifi-hal \
     libwifiobserver \
     libwpa_client \
     libxiaomi_qcril \
     libxml \
+    libxtadapter \
     libclearkeycasplugin \
     libdrmclearkeyplugin \
     nfc_nci.thn31nfc.tms \
@@ -1438,6 +1462,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.ImsRtpService-aidl-Impl \
     vendor.qti.data.factoryservice-V1-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
+    vendor.qti.gnss-V7-ndk \
+    vendor.qti.gnss-service \
     vendor.qti.hardware.agm-V1-ndk \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
@@ -1487,8 +1513,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.configaidlservice-V1-ndk \
     vendor.qti.ims.connectionaidlservice-V1-ndk \
     vendor.qti.ims.factoryaidlservice-V1-ndk \
+    vendor.qti.ims.imscmaidlservice-V1-ndk \
     vendor.qti.ims.rcssipaidlservice-V1-ndk \
     vendor.qti.ims.rcsuceaidlservice-V1-ndk \
+    vendor.qti.ims.uceaidlservice-V1-ndk \
     vendor.qti.latencyaidlservice-V1-ndk \
     vendor.qti.memory.pasrmanager-V1-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk \
@@ -1526,6 +1554,7 @@ PRODUCT_PACKAGES += \
     audioeffectservice_qti.xml \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
+    bttpi-saidl.xml \
     c2_manifest_vendor.xml \
     c2_manifest_vendor_audio.xml \
     fingerprint-odm.xml \
@@ -1549,8 +1578,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.factoryaidlservice.xml \
     vendor.qti.ims.imscmaidlservice.xml \
     vendor.qti.ims.uceaidlservice.xml \
+    vendor.qti.qspmhal-service.xml \
     vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
     vendor.xiaomi.hardware.micharge.xml \
+    android.hardware.weaver.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
     vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     adpl \
