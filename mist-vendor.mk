@@ -587,6 +587,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/displayconfig/display_id_4630946916234099603.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946916234099603.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/displayconfig/display_id_4630947039571902851.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902851.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/excluded-input-devices.xml:$(TARGET_COPY_OUT_VENDOR)/etc/excluded-input-devices.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
     vendor/xiaomi/mist/proprietary/vendor/etc/hal_uuid_map_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hal_uuid_map_config.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/hostapd/hostapd.accept:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd.accept \
@@ -610,6 +611,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/nfc-service-tms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-tms.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/qcrilNrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrilNrd.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
+    vendor/xiaomi/mist/proprietary/vendor/etc/init/qwesd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qwesd.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/secure_element-service-tms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/secure_element-service-tms.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.dpmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dpmd.rc \
@@ -716,6 +718,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/qcrilnr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qcrilnr@2.0.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/qspm.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qspm.policy \
+    vendor/xiaomi/mist/proprietary/vendor/etc/seccomp_policy/qwesd@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qwesd@2.0.policy \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_aod.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_aod.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_default_sensors.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/parrot_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_dynamic_sensors.json \
@@ -778,6 +781,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
     vendor/xiaomi/mist/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
+    vendor/xiaomi/mist/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/stub_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/stub_audio_policy_configuration.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/satellite_access_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/satellite_access_config.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/sats2.dat:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/sats2.dat \
@@ -1002,6 +1007,7 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.common-V5-ndk_mist \
     android.hardware.graphics.composer3-V3-ndk_mist \
     android.media.audio.common.types-V2-ndk_mist \
+    btaudio_offload_if \
     com.qti.ois.bu63169gwz \
     com.qti.sensor.p19_aac_gc08a8_front_i \
     com.qti.sensor.p19_aac_ov50d40_main_ii \
@@ -1080,10 +1086,37 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
+    com.qti.chiusecaseselector \
+    com.qti.feature2.anchorsync \
+    com.qti.feature2.demux \
+    com.qti.feature2.derivedoffline \
+    com.qti.feature2.frameselect \
+    com.qti.feature2.fusion \
+    com.qti.feature2.generic \
+    com.qti.feature2.gs.netrani \
+    com.qti.feature2.hdr \
+    com.qti.feature2.mcreprocrt \
+    com.qti.feature2.memcpy \
+    com.qti.feature2.mfsr.netrani \
+    com.qti.feature2.mfsr.sm8450 \
+    com.qti.feature2.mfsr \
+    com.qti.feature2.ml.fillmore \
+    com.qti.feature2.ml \
+    com.qti.feature2.mux \
+    com.qti.feature2.qcfa \
+    com.qti.feature2.rawhdr \
+    com.qti.feature2.realtimeserializer \
+    com.qti.feature2.rt \
+    com.qti.feature2.rtmcx \
+    com.qti.feature2.serializer \
+    com.qti.feature2.statsregeneration \
+    com.qti.feature2.stub \
+    com.qti.feature2.swmf \
     com.qti.settings.clarence \
     com.qti.settings.netrani \
     com.qti.stats.common \
     com.qualcomm.qti.dpm.api@1.0 \
+    deviceInfoServiceModuleNr \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
@@ -1128,14 +1161,21 @@ PRODUCT_PACKAGES += \
     lib-imscommon \
     lib-imsdcservice \
     lib-imsdpl \
+    lib-imsqimf \
     lib-imsrcsservice \
     lib-imsservice \
     lib-imsvtcore \
+    lib-imsxml \
     lib-rtpcommon \
     lib-rtpcore \
     lib-rtpsl \
     libATFWD \
+    libAlacSwDec \
+    libApeSwDec \
+    libCB \
+    libEvrcSwCodec \
     libFaceUnlock \
+    libFlacSwDec \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
@@ -1143,15 +1183,23 @@ PRODUCT_PACKAGES += \
     libMiDispDevManager \
     libMiPhotoFilter \
     libOpenCL \
+    libOpenCL_adreno \
     libQSEEComAPI \
     libQTEEConnector_listener \
     libQTEEConnector_vendor \
+    libQcelp13SwCodec \
     libQtiRilLoadable \
+    libQtiSocket \
     libSNPE \
+    libadm \
+    libadreno_app_profiles \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
     libagm \
+    libagm_compress_plugin \
+    libagm_mixer_plugin \
+    libagm_pcm_plugin \
     libagmclient \
     libagmipcservice \
     libanc_night \
@@ -1164,10 +1212,12 @@ PRODUCT_PACKAGES += \
     libats \
     libaudio_aidl_conversion_common_ndk_mist \
     libaudio_log_utils \
+    libaudiochargerlistener \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl_mist \
     libaudioutils_mist \
+    libbatching \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_mist \
     libbluetooth_audio_session_aidl_qti \
@@ -1176,7 +1226,9 @@ PRODUCT_PACKAGES += \
     libbluetooth_audio_session_qti_2_1 \
     libbtnv \
     libc++_shared \
+    libcacertclient \
     libcamera2ndk_vendor_mist \
+    libcamerapostproc \
     libcamxcommonutils \
     libcamxexternalformatutils \
     libcamxfacialfeatures \
@@ -1187,6 +1239,8 @@ PRODUCT_PACKAGES += \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
+    libcdfw \
+    libcdsp_default_listener \
     libcdsprpc \
     libchilog \
     libcneapiclient \
@@ -1210,6 +1264,7 @@ PRODUCT_PACKAGES += \
     libdrmfs \
     libdrmtime \
     libdrmutils \
+    libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
     libeffects \
@@ -1220,8 +1275,10 @@ PRODUCT_PACKAGES += \
     libfilefinder \
     libflatmode \
     libfpsmonitor \
+    libgeofencing \
     libgf_hal \
     libgnss \
+    libgnsspps \
     libgps.utils \
     libgpu_tonemapper \
     libgralloc.qti \
@@ -1242,27 +1299,42 @@ PRODUCT_PACKAGES += \
     libizat_client_api \
     libizat_core \
     libjson \
+    libkernelmanager \
     libkeymasterdeviceutils \
     libkeymasterutils \
     libkeystore-engine-wifi-hidl \
     liblbs_core \
     liblearningmodule \
+    liblistensoundmodel2vendor \
     libllvm-glnext \
+    libllvm-qcom \
+    libllvm-qgl \
     libloc_api_v02 \
+    libloc_api_wds \
     libloc_base_util \
     libloc_core \
+    libloc_eng_hub \
     libloc_mq_client \
+    libloc_qwes_iface \
+    libloc_ril_client \
+    libloc_socket \
     libloc_util \
     liblocation_api \
+    liblocation_api_msg \
+    liblocation_client_api \
+    liblocation_integration_api \
     liblocationservice \
     liblocationservice_glue \
     liblocdiagiface \
     liblowi_client \
     liblowi_common \
+    liblowi_wifihal \
     liblx-ar_util \
     liblx-osal \
     libmapperutils \
+    libmcs \
     libmdmdetect \
+    libmdsprpc \
     libmemperfd \
     libmemutils \
     libmi-stc-HW-modulate \
@@ -1311,7 +1383,9 @@ PRODUCT_PACKAGES += \
     libqc2audio_basecodec \
     libqc2audio_core \
     libqc2audio_hooks \
+    libqc2audio_hwaudiocodec \
     libqc2audio_platform \
+    libqc2audio_swaudiocodec \
     libqc2audio_utils \
     libqcbor \
     libqcc_file_agent \
@@ -1325,16 +1399,26 @@ PRODUCT_PACKAGES += \
     libqcodec2_platform \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
+    libqcrilDataModule \
     libqcrilNr \
+    libqcrilNrCellInfoModule \
     libqcrilNrFramework \
+    libqcrilNrImsModule \
     libqcrilNrLogger \
+    libqcrilNrPbmModule \
     libqcrilNrQtiBus \
     libqcrilNrQtiMutex \
+    libqcrilNrSmsModule \
+    libqcrilNrSocketModule \
     libqcrilNrVoiceModule \
+    libqcrildataaidl \
+    libqcrildatactl \
+    libqcrildataqos \
     libqdMetaData \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdi \
+    libqdpr \
     libqdutils \
     libqisl \
     libqmi \
@@ -1372,6 +1456,7 @@ PRODUCT_PACKAGES += \
     libscveCommon_stub \
     libscveObjectSegmentation \
     libscveObjectTracker \
+    libscveObjectTracker_stub \
     libsdedrm \
     libsdm-color \
     libsdm-colormgr-algo \
@@ -1381,18 +1466,24 @@ PRODUCT_PACKAGES += \
     libsdmextension \
     libsdmutils \
     libsdr2hdr \
+    libsdsprpc \
     libseclog \
     libsensorndkbridge_mist \
     libsensorslog \
     libshsc \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
+    libsndcardparser \
+    libsns_direct_channel_stub \
     libsnsapi \
+    libsnsdiaglog \
     libsoc_helper \
     libspl \
     libsre \
     libssc \
+    libssc_default_listener \
     libssd \
+    libsynergy_loc_api \
     libsynx \
     libsys_info_cache \
     libsystem_health_mon2 \
@@ -1438,12 +1529,15 @@ PRODUCT_PACKAGES += \
     qcrilNr_aidl_UimRemoteServer \
     qcrilNr_aidl_UimService \
     qcrilNr_aidl_common \
+    qcril_client \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
     qti.video.utils.videobufferlayout \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
+    sensors.ssc \
+    sensors.touch.detect \
     libaudiopreprocessing \
     libbundleaidl_mist \
     libbundlewrapper \
@@ -1473,17 +1567,24 @@ PRODUCT_PACKAGES += \
     vendor.qti.ImsRtpService-aidl-Impl \
     vendor.qti.data.factoryservice-V1-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
+    vendor.qti.diaghal-V1-ndk \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
     vendor.qti.hardware.agm-V1-ndk \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
+    vendor.qti.hardware.cacertaidlservice-V1-ndk \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk \
+    vendor.qti.hardware.data.connectionaidl-V1-ndk \
+    vendor.qti.hardware.data.connectionfactory-V1-ndk \
+    vendor.qti.hardware.data.dataactivity-V1-ndk \
     vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
+    vendor.qti.hardware.data.iwlandata-V2-ndk \
+    vendor.qti.hardware.data.ka-V1-ndk \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.display.color-V1-ndk_mist \
@@ -1507,6 +1608,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.atfwd-V1-ndk \
     vendor.qti.hardware.radio.common-V1-ndk \
     vendor.qti.hardware.radio.ims-V16-ndk \
+    vendor.qti.hardware.radio.internal.deviceinfo-V1-ndk \
     vendor.qti.hardware.radio.lpa-V1-ndk \
     vendor.qti.hardware.radio.qcriNvOpt-V1-ndk \
     vendor.qti.hardware.radio.qcrilhook-V1-ndk \
@@ -1568,6 +1670,7 @@ PRODUCT_PACKAGES += \
     bttpi-saidl.xml \
     c2_manifest_vendor.xml \
     c2_manifest_vendor_audio.xml \
+    deviceinfo-saidl.xml \
     fingerprint-odm.xml \
     fp-aidl.xml \
     imsdcservice-saidl.xml \
@@ -1602,6 +1705,7 @@ PRODUCT_PACKAGES += \
     cdsprpcd \
     cnss-daemon \
     consumerird \
+    diag-router \
     displayfeature \
     engine-service \
     android.hardware.biometrics.fingerprint-service.odm \
@@ -1658,6 +1762,7 @@ PRODUCT_PACKAGES += \
     qrtr-lookup \
     qrtr-ns \
     qseecomd \
+    qwesd \
     rmt_storage \
     slim_daemon \
     sscrpcd \

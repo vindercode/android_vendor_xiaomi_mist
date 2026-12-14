@@ -2,4 +2,4 @@
 
 `stock-files.tsv` records the licenses of the selected OTA inputs. `stock-files.sha256` records their original OTA hashes. `published-files.sha256` verifies the files shipped in this repository.
 
-The three `audio_effects_config.xml` files and the thermal and USB service init scripts use device-specific library or executable names to avoid conflicting Android install paths. These five files retain the stock license and copyright notices. The device tree's extraction fixups reproduce their published bytes from the verified OTA.
+The three `audio_effects_config.xml` files and the thermal and USB service init scripts use device-specific library or executable names to avoid conflicting Android install paths. The USB gadget script `init.qcom.usb.rc` uses the Android product model in place of the stock shell helper. All six modified files retain the original copyright and license notices. The device tree's extraction fixups reproduce the published files from the verified OTA.

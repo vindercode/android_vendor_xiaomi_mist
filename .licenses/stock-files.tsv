@@ -80,6 +80,7 @@ proprietary/vendor/etc/excluded-input-devices.xml	Embedded BSD grant
 proprietary/vendor/etc/init/android.hardware.thermal-service.qti.rc	BSD-3-Clause-Clear
 proprietary/vendor/etc/init/android.hardware.usb-service.qti.rc	BSD-3-Clause-Clear
 proprietary/vendor/etc/init/android.hardware.usb.gadget-service.qti.rc	BSD-3-Clause-Clear
+proprietary/vendor/etc/init/hw/init.qcom.usb.rc	Embedded BSD grant and BSD-3-Clause-Clear
 proprietary/vendor/etc/init/init.qti.display_boot.rc	Embedded BSD grant
 proprietary/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc	Embedded BSD grant
 proprietary/vendor/etc/init/vendor.qti.hardware.lights.service.rc	Apache-2.0

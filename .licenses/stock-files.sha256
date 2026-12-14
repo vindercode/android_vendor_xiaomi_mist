@@ -79,6 +79,7 @@ d18fbc741f563e89ec52a8eb632f7ee41e6b30f7ebc0e6dab88cdc69355a42e4  proprietary/ve
 8dc8ab6db50edb80aec5f6ea9396970edecbfb2a9fcbc033169d88d1386b66b5  proprietary/vendor/etc/init/android.hardware.thermal-service.qti.rc
 d930596fd5216cd2969f758467e5c3fa150cd0f4cab83b7c4a0eb69d425efb7e  proprietary/vendor/etc/init/android.hardware.usb-service.qti.rc
 a48811734df0bd68e031839bd5b3fd21d4c892ec1e8e063ec202c784f7a58aa8  proprietary/vendor/etc/init/android.hardware.usb.gadget-service.qti.rc
+8bc9bc911237863a7d3511986126d61add8d1ca574e4a597ff32584c0e1bf6e1  proprietary/vendor/etc/init/hw/init.qcom.usb.rc
 21de1b2cbdb30bfb976d53f2e7c2fb165ba105731a8a7152068f0a608490cefa  proprietary/vendor/etc/init/init.qti.display_boot.rc
 d5c80d2b4e61f05b0186db6fa9c198193bd80db621225ed6bdb8d01847a39f6c  proprietary/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc
 dd42446a73e8c12c7945903911c81f84e9193946e0281301be3c98462db58736  proprietary/vendor/etc/init/vendor.qti.hardware.lights.service.rc
