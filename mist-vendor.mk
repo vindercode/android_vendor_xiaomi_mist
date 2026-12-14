@@ -1300,6 +1300,7 @@ PRODUCT_PACKAGES += \
     libcamxfdalgo \
     libcamxfdengine \
     libcamxhwnodecontext \
+    libcamxifestriping \
     libcamximageformatutils \
     libcamxsettingsmanager \
     libcamxstatscore \
@@ -1365,6 +1366,9 @@ PRODUCT_PACKAGES += \
     libidl \
     libintervmipc \
     libipanat \
+    libipebpsstriping \
+    libipebpsstriping170 \
+    libipebpsstriping480 \
     libizat_client_api \
     libizat_core \
     libjson \
@@ -1437,6 +1441,7 @@ PRODUCT_PACKAGES += \
     liboffloadhal \
     libopencv \
     libopencv3a \
+    libopestriping \
     libops \
     libos \
     libpal_net_if \
@@ -1565,6 +1570,7 @@ PRODUCT_PACKAGES += \
     libsys_info_cache \
     libsystem_health_mon2 \
     libtestutils \
+    libtfestriping \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
