@@ -1374,6 +1374,7 @@ PRODUCT_PACKAGES += \
     libos \
     libpal_net_if \
     libpalclient \
+    libpalipcservice \
     libpaperMode \
     libpasn \
     libpdmapper \
@@ -1501,6 +1502,7 @@ PRODUCT_PACKAGES += \
     libtime_genoff \
     libtinycompress \
     libtinyxml2_1 \
+    libtinyxml2_mist \
     libtms_log_record \
     libtms_seimpl_tee \
     libtruetone \
