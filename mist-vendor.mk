@@ -1134,6 +1134,7 @@ PRODUCT_PACKAGES += \
     libMiPhotoFilter \
     libOpenCL \
     libQSEEComAPI \
+    libQTEEConnector_listener \
     libQtiRilLoadable \
     libSNPE \
     libadreno_utils \
