@@ -1245,7 +1245,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmorpho_HdrChecker \
     libmpbase \
-    libnbaio_mono \
     libnetfilter_conntrack \
     libnfnetlink \
     libnicm \
