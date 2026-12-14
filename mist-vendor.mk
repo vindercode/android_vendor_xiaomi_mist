@@ -669,6 +669,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/mdss_dsi_p19_38_0e_0a_video_dphy_mi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mdss_dsi_p19_38_0e_0a_video_dphy_mi.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_c2_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2_audio.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_google_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_audio.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_google_c2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_c2.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_google_c2_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_c2_audio.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_google_c2_video.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_c2_video.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_google_telephony.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_telephony.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_performance_ravelin.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_ravelin.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_ravelin.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_ravelin.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/media_codecs_vendor_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_vendor_audio.xml \
@@ -1051,7 +1056,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     7816-3-T1 \
     android.frameworks.sensorservice-V1-ndk_mist \
+    android.hardware.audio.common-V2-ndk_mist \
+    android.hardware.audio.core-V1-ndk_mist \
     android.hardware.audio.core.sounddose-V1-ndk_mist \
+    android.hardware.audio.effect-V1-ndk_mist \
     android.hardware.bluetooth.audio-impl_mist \
     android.hardware.camera.common-V2-ndk_mist \
     android.hardware.camera.device-V1-ndk_mist \
@@ -1245,6 +1253,9 @@ PRODUCT_PACKAGES += \
     libQtiRilLoadable \
     libQtiSocket \
     libSNPE \
+    lib_bt_aptx \
+    lib_bt_ble \
+    lib_bt_bundle \
     libadm \
     libadreno_app_profiles \
     libadreno_utils \
@@ -1293,6 +1304,9 @@ PRODUCT_PACKAGES += \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
+    libcapiv2svacnnvendor \
+    libcapiv2svarnnvendor \
+    libcapiv2uvvendor \
     libcdfw \
     libcdsp_default_listener \
     libcdsprpc \
@@ -1328,6 +1342,7 @@ PRODUCT_PACKAGES += \
     libfastcvopt \
     libfilefinder \
     libflatmode \
+    libfmpal \
     libfpsmonitor \
     libgeofencing \
     libgf_hal \
@@ -1402,6 +1417,7 @@ PRODUCT_PACKAGES += \
     libmialgo_utils \
     libmiface \
     libmifpext_fod \
+    libmikaraoke \
     libminkdescriptor \
     libminksocket_vendor \
     libmis6 \
@@ -1503,6 +1519,7 @@ PRODUCT_PACKAGES += \
     libqti-scenariod \
     libqti-util \
     libqti_vndfwk_detect_vendor \
+    libqtigefar \
     libqtikeymint \
     libqtivibratoreffect \
     libqtivibratoreffectoffload \
@@ -1718,6 +1735,10 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.oldcredential-V1-ndk \
     vendor.xiaomi.hw.touchfeature-V1-ndk \
     vendor.xiaomi.sensor.citsensorservice-V1-ndk \
+    vendor_lib_rfsa_adsp_misound_karaoke_res_bin \
+    vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
+    vendor_lib_rfsa_adsp_misound_res_headphone_bin \
+    vendor_lib_rfsa_adsp_misound_res_spk_bin \
     libdisplaycount \
     libmiXmlParser_odm \
     librhytheyecare \
