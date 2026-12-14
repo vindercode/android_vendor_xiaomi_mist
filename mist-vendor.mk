@@ -1360,6 +1360,7 @@ PRODUCT_PACKAGES += \
     liblbs_core \
     liblearningmodule \
     liblistensoundmodel2vendor \
+    liblistensoundmodelaidl \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
@@ -1630,6 +1631,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
+    vendor.qti.hardware.ListenSoundModelAidl-V1-ndk \
     vendor.qti.hardware.agm-V1-ndk \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
@@ -1725,6 +1727,7 @@ PRODUCT_PACKAGES += \
     ims \
     qcrilmsgtunnel \
     qcrilhook \
+    vendor.qti.ims.datachannelservice-V3-java \
     vendor.qti.imsdatachannel \
     ImsRtpService-aidl.xml \
     android.hardware.biometrics.face-v4.xml \
