@@ -1128,6 +1128,7 @@ PRODUCT_PACKAGES += \
     libATFWD \
     libFaceUnlock \
     libGPTEE_vendor \
+    libGPreqcancel \
     libGPreqcancel_svc \
     libMiDispDevManager \
     libMiPhotoFilter \
@@ -1185,6 +1186,7 @@ PRODUCT_PACKAGES += \
     libdither \
     libdmabufheap_mist \
     libdrmfs \
+    libdrmtime \
     libdrmutils \
     libdsi_netctrl \
     libdsutils \
@@ -1262,6 +1264,7 @@ PRODUCT_PACKAGES += \
     liboffloadhal \
     libopencv \
     libopencv3a \
+    libops \
     libos \
     libpal_net_if \
     libpalclient \
@@ -1287,6 +1290,7 @@ PRODUCT_PACKAGES += \
     libqcrilNrVoiceModule \
     libqdMetaData \
     libqdi \
+    libqisl \
     libqmi \
     libqmi_cci \
     libqmi_client_helper \
@@ -1312,6 +1316,7 @@ PRODUCT_PACKAGES += \
     libril-db \
     libril-legacy \
     librilqmimiscservices \
+    librpmb \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -1330,8 +1335,10 @@ PRODUCT_PACKAGES += \
     libsnapdragoncolor-manager \
     libsnsapi \
     libsoc_helper \
+    libspl \
     libsre \
     libssc \
+    libssd \
     libsynx \
     libsys_info_cache \
     libsystem_health_mon2 \
