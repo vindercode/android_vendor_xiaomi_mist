@@ -1410,7 +1410,6 @@ PRODUCT_PACKAGES += \
     libvideotxr \
     libvmfilexfer \
     libvmmem \
-    libwifi-hal-ctrl \
     libwifi-hal \
     libwifiobserver \
     libwpa_client \
