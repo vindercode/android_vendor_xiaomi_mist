@@ -89,6 +89,7 @@ proprietary/vendor/etc/media_profiles.xml	Apache-2.0
 proprietary/vendor/etc/microphone_characteristics.xml	Embedded BSD grant
 proprietary/vendor/etc/powerhint.xml	BSD-3-Clause-Clear
 proprietary/vendor/etc/r_submix_audio_policy_configuration.xml	Apache-2.0
+proprietary/vendor/etc/snapdragon_color_libs_config.xml	Embedded BSD grants
 proprietary/vendor/etc/stub_audio_policy_configuration.xml	Apache-2.0
 proprietary/vendor/etc/usb_audio_policy_configuration.xml	Apache-2.0
 proprietary/vendor/etc/usecaseKvManager.xml	Embedded BSD grant

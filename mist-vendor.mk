@@ -777,6 +777,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/config/sns_wrist_pedo.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_wrist_pedo.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/xiaomi/mist/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
+    vendor/xiaomi/mist/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/stub_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/stub_audio_policy_configuration.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/satellite_access_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/satellite_access_config.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/sats2.dat:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/sats2.dat \
@@ -1189,12 +1190,14 @@ PRODUCT_PACKAGES += \
     libcdsprpc \
     libchilog \
     libcneapiclient \
+    libcolor-default \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libconfigdb \
     libdataitems \
     libdiag \
     libdigital-dimming \
+    libdisp-aba \
     libdisplayconfig.qti \
     libdisplaydebug \
     libdisplayfeature \
@@ -1203,6 +1206,7 @@ PRODUCT_PACKAGES += \
     libdisplayskuutils \
     libdither \
     libdmabufheap_mist \
+    libdpps \
     libdrmfs \
     libdrmtime \
     libdrmutils \
@@ -1227,6 +1231,7 @@ PRODUCT_PACKAGES += \
     libgsl \
     libgui_mist \
     libhdr10plus \
+    libhdr_tm \
     libhdrmode \
     libhidparser \
     libhistogram \
@@ -1327,7 +1332,10 @@ PRODUCT_PACKAGES += \
     libqcrilNrQtiMutex \
     libqcrilNrVoiceModule \
     libqdMetaData \
+    libqdcm-algo \
+    libqdcm-json-mode-parser \
     libqdi \
+    libqdutils \
     libqisl \
     libqmi \
     libqmi_cci \
@@ -1340,6 +1348,7 @@ PRODUCT_PACKAGES += \
     libqmiservices \
     libqrtr \
     libqrtrclient \
+    libqseed3 \
     libqservice \
     libqspm-mem-utils-vendor \
     libqti-perfd-client \
@@ -1354,6 +1363,7 @@ PRODUCT_PACKAGES += \
     libqtivibratoreffect \
     libqtivibratoreffectoffload \
     librcc \
+    librcmask \
     libril-db \
     libril-legacy \
     librilqmimiscservices \
@@ -1364,6 +1374,7 @@ PRODUCT_PACKAGES += \
     libscveObjectTracker \
     libsdedrm \
     libsdm-color \
+    libsdm-colormgr-algo \
     libsdm-disp-vndapis \
     libsdmcore \
     libsdmdal \
@@ -1375,6 +1386,7 @@ PRODUCT_PACKAGES += \
     libsensorslog \
     libshsc \
     libsnapdragoncolor-manager \
+    libsnapdragoncolor-qdcm \
     libsnsapi \
     libsoc_helper \
     libspl \
