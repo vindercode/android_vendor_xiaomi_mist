@@ -1681,6 +1681,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-service-qti.xml \
     android.hardware.radio.config.xml \
     android.hardware.security.keymint-service-qti.xml \
+    atfwd-saidl.xml \
     audioeffectservice_qti.xml \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
@@ -1689,6 +1690,7 @@ PRODUCT_PACKAGES += \
     c2_manifest_vendor_audio.xml \
     deviceinfo-saidl.xml \
     fingerprint-odm.xml \
+    fm_hci.xml \
     fp-aidl.xml \
     imsdcservice-saidl.xml \
     manifest_audio_qti_services.xml \
@@ -1701,6 +1703,7 @@ PRODUCT_PACKAGES += \
     vendor-qti-hardware-sensorscalibrate.xml \
     vendor.qti.camera.postproc-impl.xml \
     vendor.qti.camera.provider.xml \
+    vendor.qti.gnss-service.xml \
     vendor.qti.hardware.display.allocator-service.xml \
     vendor.qti.hardware.display.composer-service.xml \
     vendor.qti.hardware.lights.service.xml \

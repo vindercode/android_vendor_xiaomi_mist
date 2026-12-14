@@ -21111,6 +21111,15 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
+    name: "atfwd-saidl.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/atfwd-saidl.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
     name: "audioeffectservice_qti.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/audioeffectservice_qti.xml",
@@ -21177,6 +21186,15 @@ prebuilt_etc_xml {
     name: "fingerprint-odm.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/fingerprint-odm.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "fm_hci.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/fm_hci.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -21285,6 +21303,15 @@ prebuilt_etc_xml {
     name: "vendor.qti.camera.provider.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.gnss-service.xml",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.gnss-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
