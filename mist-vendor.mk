@@ -1169,7 +1169,6 @@ PRODUCT_PACKAGES += \
     libcdsprpc \
     libchilog \
     libcneapiclient \
-    libcodec2_hidl_plugin \
     libcolortempmode \
     libcom.qti.chinodeutils \
     libconfigdb \
