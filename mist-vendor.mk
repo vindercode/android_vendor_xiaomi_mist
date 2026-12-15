@@ -815,6 +815,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/stub_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/stub_audio_policy_configuration.xml \
+    vendor/xiaomi/mist/proprietary/vendor/etc/sysconfig/cacert-oem-defined-uids.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/cacert-oem-defined-uids.xml \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/satellite_access_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/satellite_access_config.json \
     vendor/xiaomi/mist/proprietary/vendor/etc/telephony/sats2.dat:$(TARGET_COPY_OUT_VENDOR)/etc/telephony/sats2.dat \
     vendor/xiaomi/mist/proprietary/vendor/etc/thermal-camera.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-camera.conf \
@@ -1391,6 +1392,7 @@ PRODUCT_PACKAGES += \
     libipebpsstriping480 \
     libizat_client_api \
     libizat_core \
+    libjnihelper \
     libjson \
     libkernelmanager \
     libkeymasterdeviceutils \
@@ -1789,6 +1791,7 @@ PRODUCT_PACKAGES += \
     libmiXmlParser_odm \
     librhytheyecare \
     vendor.xiaomi.hardware.miauthsecretd-V1-ndk \
+    CACertService \
     ImsDataChannelService \
     QtiTelephonyService \
     QtiTelephony \
@@ -1809,6 +1812,7 @@ PRODUCT_PACKAGES += \
     bttpi-saidl.xml \
     c2_manifest_vendor.xml \
     c2_manifest_vendor_audio.xml \
+    cacert-saidl.xml \
     deviceinfo-saidl.xml \
     dpm-saidl.xml \
     fingerprint-odm.xml \
