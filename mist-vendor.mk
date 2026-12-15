@@ -301,6 +301,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/odm/etc/mdss_dsi_p19_38_0e_0a_p11_video_dphy_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p19_38_0e_0a_p11_video_dphy_mi.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/mdss_dsi_p19_38_0e_0a_p20_video_dphy_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p19_38_0e_0a_p20_video_dphy_mi.xml \
     vendor/xiaomi/mist/proprietary/odm/etc/mdss_dsi_p19_38_0e_0a_video_dphy_mi.xml:$(TARGET_COPY_OUT_ODM)/etc/mdss_dsi_p19_38_0e_0a_video_dphy_mi.xml \
+    vendor/xiaomi/mist/proprietary/product/etc/displayconfig/display_id_4630947209283464321.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4630947209283464321.xml \
     vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/qcrilhook.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qcrilhook.xml \
     vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/xiaomi/mist/proprietary/system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.ims.rcsservice.xml \
@@ -607,6 +608,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/android.hardware.power-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power-service.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service-qti.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/audiohalservice_qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/audiohalservice_qti.rc \
+    vendor/xiaomi/mist/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
+    vendor/xiaomi/mist/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
+    vendor/xiaomi/mist/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/fingerprint-odm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-odm.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/ims-dataservice-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims-dataservice-daemon.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
@@ -645,6 +649,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2audio@1.0-service.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.qti.qspmhal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal-service.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
+    vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
     vendor/xiaomi/mist/proprietary/vendor/etc/init/vendor.xiaomi.hardware.micharge-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.micharge-service.rc \
@@ -1051,7 +1056,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mist/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
     vendor/xiaomi/mist/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/xiaomi/mist/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
-    vendor/xiaomi/mist/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin
+    vendor/xiaomi/mist/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n31.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n31.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n32.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n32.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n33.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n33.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n34.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n34.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n35.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n35.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n36.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n36.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n37.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n37.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n54.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n54.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n55.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n55.bin \
+    vendor/xiaomi/mist/proprietary/vendor/lib64/rfs/dsp/bm2n56.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/rfs/dsp/bm2n56.bin
 
 PRODUCT_PACKAGES += \
     7816-3-T1 \
@@ -1267,6 +1282,7 @@ PRODUCT_PACKAGES += \
     libagm_pcm_plugin \
     libagmclient \
     libagmipcservice \
+    libagmmixer \
     libanc_night \
     libanc_single_rt_bokeh \
     libar-acdb \
@@ -1305,6 +1321,8 @@ PRODUCT_PACKAGES += \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
+    libcamxswprocessalgo \
+    libcamxtintlessalgo \
     libcapiv2svacnnvendor \
     libcapiv2svarnnvendor \
     libcapiv2uvvendor \
@@ -1312,6 +1330,7 @@ PRODUCT_PACKAGES += \
     libcdsp_default_listener \
     libcdsprpc \
     libchilog \
+    libcne \
     libcneapiclient \
     libcolor-default \
     libcolortempmode \
@@ -1363,6 +1382,7 @@ PRODUCT_PACKAGES += \
     libhidparser \
     libhistogram \
     libhistprocess \
+    libhme \
     libidl \
     libintervmipc \
     libipanat \
@@ -1426,7 +1446,13 @@ PRODUCT_PACKAGES += \
     libminksocket_vendor \
     libmis6 \
     libmisight \
+    libmmcamera_bestats \
+    libmmcamera_cac \
+    libmmcamera_lscv35 \
+    libmmcamera_lut2d \
     libmmcamera_mfnr \
+    libmmcamera_mfnr_t4 \
+    libmmcamera_pdpc \
     libmorpho_HdrChecker \
     libmpbase \
     libnetfilter_conntrack \
@@ -1515,6 +1541,7 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqseed3 \
     libqservice \
+    libqsocket \
     libqspm-mem-utils-vendor \
     libqti-perfd-client \
     libqti-perfd \
@@ -1620,6 +1647,18 @@ PRODUCT_PACKAGES += \
     qtiPeripheralMgr \
     qtiril-utils \
     qtiwakelock \
+    libadsp_jpege_skel \
+    libapn_dsp_skel \
+    libbitml_nsp_skel \
+    libbitml_nsp_v2_skel \
+    libcamera_nn_skel \
+    libdspCV_skel \
+    libfastcvadsp \
+    libfastcvdsp_skel \
+    libhdr_skel \
+    libhme_dsp_skel \
+    libmctfengine_skel \
+    libsw2dlut_dsp_skel \
     sensors.ssc \
     sensors.touch.detect \
     libaudiopreprocessing \
@@ -1685,6 +1724,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.fm-V1-ndk \
     vendor.qti.hardware.fm@1.0 \
+    vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
     vendor.qti.hardware.pal-V1-ndk \
     vendor.qti.hardware.perf2-V1-ndk \
     vendor.qti.hardware.qseecom-V1-ndk \
@@ -1750,6 +1790,7 @@ PRODUCT_PACKAGES += \
     librhytheyecare \
     vendor.xiaomi.hardware.miauthsecretd-V1-ndk \
     ImsDataChannelService \
+    QtiTelephonyService \
     QtiTelephony \
     ims \
     qcrilmsgtunnel \
@@ -1808,6 +1849,7 @@ PRODUCT_PACKAGES += \
     audioadsprpcd \
     batterysecret \
     cdsprpcd \
+    cnd \
     cnss-daemon \
     consumerird \
     diag-router \
@@ -1868,6 +1910,7 @@ PRODUCT_PACKAGES += \
     qrtr-lookup \
     qrtr-ns \
     qseecomd \
+    qti \
     qwesd \
     rmt_storage \
     slim_daemon \
@@ -1876,6 +1919,7 @@ PRODUCT_PACKAGES += \
     ssgqmigd \
     ssgqmigd64 \
     ssgtzd \
+    tftp_server \
     time_daemon \
     vendor.dpmd \
     vendor.qti.qspmhal-service \
