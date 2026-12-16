@@ -1274,6 +1274,7 @@ PRODUCT_PACKAGES += \
     lib_bt_bundle \
     libadm \
     libadreno_app_profiles \
+    libadreno_compiler_cl \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
@@ -1284,6 +1285,7 @@ PRODUCT_PACKAGES += \
     libagmclient \
     libagmipcservice \
     libagmmixer \
+    libaidenoiser \
     libanc_night \
     libanc_single_rt_bokeh \
     libar-acdb \
@@ -1300,6 +1302,7 @@ PRODUCT_PACKAGES += \
     libaudioserviceexampleimpl_mist \
     libaudioutils_mist \
     libbatching \
+    libbitmlengine \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_mist \
     libbluetooth_audio_session_aidl_qti \
@@ -1378,6 +1381,7 @@ PRODUCT_PACKAGES += \
     libgsl \
     libgui_mist \
     libhdr10plus \
+    libhdr_stub \
     libhdr_tm \
     libhdrmode \
     libhidparser \
@@ -1393,6 +1397,7 @@ PRODUCT_PACKAGES += \
     libizat_client_api \
     libizat_core \
     libjnihelper \
+    libjpege \
     libjson \
     libkernelmanager \
     libkeymasterdeviceutils \
@@ -1429,10 +1434,13 @@ PRODUCT_PACKAGES += \
     liblx-osal \
     libmapperutils \
     libmcs \
+    libmctfengine_stub \
     libmdmdetect \
     libmdsprpc \
     libmemperfd \
     libmemutils \
+    libmfGhostDetection \
+    libmfec \
     libmi-stc-HW-modulate \
     libmiBrightness \
     libmiSensorCtrl \
@@ -1529,6 +1537,7 @@ PRODUCT_PACKAGES += \
     libqesdk_manager \
     libqesdoem_query_sys \
     libqisl \
+    libqll \
     libqmi \
     libqmi_cci \
     libqmi_client_helper \
@@ -1581,6 +1590,7 @@ PRODUCT_PACKAGES += \
     libseclog \
     libsensorndkbridge_mist \
     libsensorslog \
+    libsfeShiftExtrapolation \
     libshsc \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
@@ -1594,6 +1604,7 @@ PRODUCT_PACKAGES += \
     libssc \
     libssc_default_listener \
     libssd \
+    libswregistrationalgo \
     libsynergy_loc_api \
     libsynx \
     libsys_info_cache \
@@ -1610,6 +1621,7 @@ PRODUCT_PACKAGES += \
     libtms_seimpl_tee \
     libtruetone \
     libui_mist \
+    libvideoml \
     libvideomode \
     libvideotxr \
     libvmfilexfer \
@@ -1787,6 +1799,8 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_karaokemix_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
     vendor_lib_rfsa_adsp_misound_res_spk_bin \
+    libSurfaceUtil_jni \
+    libimsmedia_jni \
     libdisplaycount \
     libmiXmlParser_odm \
     librhytheyecare \
