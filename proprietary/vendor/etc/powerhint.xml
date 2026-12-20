@@ -69,8 +69,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001330" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40804100, 1497, 0x40CE0000, 0x002D0028, 0x40CF4000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40804100, 1497, 0x40CE0000, 0x002D0028, 0x40CF4000, 0x002D0028,
             0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 30fps encode -->
@@ -86,8 +85,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001331" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
             0x40CF4000, 0x002D0028, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 60 FPS -->
@@ -102,7 +100,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001332" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40804100, 1497,
+            Resources="0x43034000, 0x21, 0x40804100, 1497,
             0x40CE0000, 0x0023001E, 0x40CF4000, 0x0023001E, 0x41000000, 0x4, 0x43048000, 0x32,
             0x43020000, 100, 0x4303C000, 0x17BA38"/>
 
@@ -120,8 +118,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001340" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
             0x40CF4000, 0x002D0028, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100,
             0x4303C000, 0x17BA38"/>
 
@@ -137,7 +134,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001333" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x459,
+            Resources="0x43034000, 0x21, 0x40800100, 0x459,
             0x40804100, 1497, 0x40CE0000, 0x0023001E, 0x40CF4000, 0x0023001E, 0x41000000, 0x4,
             0x43020000, 100"/>
 
@@ -151,7 +148,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001334" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x459,
+            Resources="0x43034000, 0x21, 0x40800100, 0x459,
             0x40804100, 1497, 0x41000000, 0x4, 0x43020000, 100"/>
 
         <!-- multi camera 30fps-->
@@ -165,7 +162,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001336" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x43034000, 0x21,
+            Resources="0x43034000, 0x21,
             0x40800100, 1113, 0x40804100, 1497, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- same settings for all the qvr power levels intentionally -->
@@ -344,7 +341,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001337" Enable="true" Timeout="0" Target="parrot"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera close tunings-->
@@ -357,7 +354,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001338" Enable="true" Timeout="0" Target="parrot"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera snapshot tunings-->
@@ -377,9 +374,7 @@
          <!--GROUP DOWNMIGRATE - 30 -->
          <Config
             Id="0x00001341" Enable="true" Timeout="0" Target="parrot"
-            Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40C68100, -10, 0x40C68110, -10, 
-            0x40C68120, -10, 0x40C68130, -10, 0x40C68000, -10, 0x40C68010, -10, 0x40C68020, -10,
-            0x40C68030, -10, 0x40CA8000, 0x2, 0x40804000, 0xFFF, 0x40800000, 0x76C, 0x40804100, 0xFFF,
+            Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0xFFF, 0x40800000, 0x76C, 0x40804100, 0xFFF,
             0x40800100, 0x660, 0x40CF4000, 0x0023001E, 0x40CE0000, 0x0023001E, 0x42804000, 0x0"/>
         <!-- decode 240 fps tunings-->
         <!--L CPU - max freq 700000 -->
@@ -412,8 +407,7 @@
         <!-- KSwapd Run L CPU 0-6 -->
         <Config
             Id="0x00001330" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 1094, 0x41440100, 0x5F,
-            0x43034000, 0x32,0x40800100, 1094, 0x41000100, 6,0x43048000, 0x32, 0x43020000, 100, 0x5FC00000, 0x3F"/>
+            Resources="0x43034000, 0x32,0x40800100, 1094, 0x41000100, 6,0x43048000, 0x32, 0x43020000, 100, 0x5FC00000, 0x3F"/>
 
         <!-- camera 30fps encode -->
         <!--L CPU SCHED LOAD BOOST -->
@@ -428,8 +422,7 @@
         <!-- KSwapd Run L CPU 0-6 -->
         <Config
             Id="0x00001331" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 1094, 0x41440100, 0x5F,
-            0x43034000, 0x32, 0x40800100, 1094, 0x41000100, 6, 0x43048000, 0x32, 0x43020000, 100, 0x5FC00000, 0x3F"/>
+            Resources="0x43034000, 0x32, 0x40800100, 1094, 0x41000100, 6, 0x43048000, 0x32, 0x43020000, 100, 0x5FC00000, 0x3F"/>
 
         <!-- camera 60 FPS -->
         <!--L CPU SCHED LOAD BOOST -->
@@ -442,7 +435,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001332" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40804100, 1804,
+            Resources="0x43034000, 0x21, 0x40804100, 1804,
             0x41000100, 6, 0x43048000, 0x32, 0x43020000, 100, 0x4303C000, 0x17BA38"/>
 
         <!-- camera sHDR -->
@@ -459,8 +452,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001340" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
             0x40CF4000, 0x002D0028, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100,
             0x4303C000, 0x17BA38"/>
 
@@ -475,7 +467,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001333" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x3E8,
+            Resources="0x43034000, 0x21, 0x40800100, 0x3E8,
             0x40804100, 1804, 0x41000100, 6,
             0x43020000, 100"/>
 
@@ -489,7 +481,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001334" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x459,
+            Resources="0x43034000, 0x21, 0x40800100, 0x459,
             0x40804100, 1497, 0x41000000, 0x4, 0x43020000, 100"/>
 
         <!-- multi camera 30fps-->
@@ -503,7 +495,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001336" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x43034000, 0x21,
+            Resources="0x43034000, 0x21,
             0x40800100, 1113, 0x40804100, 1497, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- same settings for all the qvr power levels intentionally -->
@@ -683,7 +675,7 @@
          <!-- KSwapd Run L CPU 0-4 -->
          <Config
              Id="0x00001337" Enable="true" Timeout="0" Target="ravelin"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF, 0x5FC00000, 0x0F"/>
 
          <!-- camera close tunings-->
@@ -697,7 +689,7 @@
          <!-- KSwapd Run L CPU 0-4 -->
          <Config
              Id="0x00001338" Enable="true" Timeout="0" Target="ravelin"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF, 0x5FC00000, 0x0F"/>
          <!-- camera snapshot tunings-->
          <!-- MPCTLV3_ALL_CPUS_PWR_CLPS_DIS, 0x1 -->
@@ -719,9 +711,7 @@
          <!-- KSwapd Run L CPU 0-6 -->
          <Config
             Id="0x00001341" Enable="true" Timeout="0" Target="ravelin"
-            Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40C68100, -10, 0x40C68110, -10,
-            0x40C68120, -10, 0x40C68130, -10, 0x40C68000, -10, 0x40C68010, -10, 0x40C68020, -10,
-            0x40C68030, -10, 0x40CA8000, 0x2, 0x40804000, 0xFFF, 0x40800000, 0x76C, 0x40804100, 0xFFF,
+            Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0xFFF, 0x40800000, 0x76C, 0x40804100, 0xFFF,
             0x40800100, 0x660, 0x40CF4000, 0x0023001E, 0x40CE0000, 0x0023001E, 0x42804000, 0x0, 0x5FC00000, 0x3F"/>
 
         <!-- decode 240 fps tunings-->
@@ -754,8 +744,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001330" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 920, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40804100, 1804,0x41000100, 6,0x43048000, 0x32, 0x43020000, 100"/>
+            Resources="0x43034000, 0x21, 0x40804100, 1804,0x41000100, 6,0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 30fps encode -->
         <!--L CPU SCHED LOAD BOOST -->
@@ -769,8 +758,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001331" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 920, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 920, 0x40804100, 1804, 0x41000100, 6,
+            Resources="0x43034000, 0x21, 0x40800100, 920, 0x40804100, 1804, 0x41000100, 6,
             0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 60 FPS -->
@@ -784,7 +772,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001332" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40804100, 1804,
+            Resources="0x43034000, 0x21, 0x40804100, 1804,
             0x41000100, 6, 0x43048000, 0x32, 0x43020000, 100, 0x4303C000, 0x17BA38"/>
 
         <!-- camera sHDR -->
@@ -801,8 +789,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001340" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
             0x40CF4000, 0x002D0028, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100,
             0x4303C000, 0x17BA38"/>
 
@@ -817,7 +804,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001333" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x3E8,
+            Resources="0x43034000, 0x21, 0x40800100, 0x3E8,
             0x40804100, 1804, 0x41000100, 6,
             0x43020000, 100"/>
 
@@ -831,7 +818,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001334" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x459,
+            Resources="0x43034000, 0x21, 0x40800100, 0x459,
             0x40804100, 1497, 0x41000000, 0x4, 0x43020000, 100"/>
 
         <!-- multi camera 30fps-->
@@ -845,7 +832,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001336" Enable="true" Timeout="0" Target="montague"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x43034000, 0x21,
+            Resources="0x43034000, 0x21,
             0x40800100, 1113, 0x40804100, 1497, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- same settings for all the qvr power levels intentionally -->
@@ -1024,7 +1011,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001337" Enable="true" Timeout="0" Target="montague"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera close tunings-->
@@ -1037,7 +1024,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001338" Enable="true" Timeout="0" Target="montague"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera snapshot tunings-->
@@ -1080,8 +1067,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001330" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 920, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40804100, 1804,0x41000100, 6,0x43048000, 0x32, 0x43020000, 100"/>
+            Resources="0x43034000, 0x21, 0x40804100, 1804,0x41000100, 6,0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 30fps encode -->
         <!--L CPU SCHED LOAD BOOST -->
@@ -1095,8 +1081,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001331" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 920, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 920, 0x40804100, 1804, 0x41000100, 6,
+            Resources="0x43034000, 0x21, 0x40800100, 920, 0x40804100, 1804, 0x41000100, 6,
             0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- camera 60 FPS -->
@@ -1110,7 +1095,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001332" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40804100, 1804,
+            Resources="0x43034000, 0x21, 0x40804100, 1804,
             0x41000100, 6, 0x43048000, 0x32, 0x43020000, 100, 0x4303C000, 0x17BA38"/>
 
         <!-- camera sHDR -->
@@ -1127,8 +1112,7 @@
         <!--CPU-LLC-DDR BWMON - Set min_freq 1555 -->
         <Config
             Id="0x00001340" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x41440100, 0x5F,
-            0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
+            Resources="0x43034000, 0x21, 0x40800100, 940, 0x40804100, 1497, 0x40CE0000, 0x002D0028,
             0x40CF4000, 0x002D0028, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100,
             0x4303C000, 0x17BA38"/>
 
@@ -1143,7 +1127,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001333" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x3E8,
+            Resources="0x43034000, 0x21, 0x40800100, 0x3E8,
             0x40804100, 1804, 0x41000100, 6,
             0x43020000, 100"/>
 
@@ -1157,7 +1141,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001334" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x43034000, 0x21, 0x40800100, 0x459,
+            Resources="0x43034000, 0x21, 0x40800100, 0x459,
             0x40804100, 1497, 0x41000000, 0x4, 0x43020000, 100"/>
 
         <!-- multi camera 30fps-->
@@ -1171,7 +1155,7 @@
         <!--CPU-DDR BWMON - io percent 100 -->
         <Config
             Id="0x00001336" Enable="true" Timeout="0" Target="montaguep"
-            Resources="0x40C68100, -10, 0x40C68000, -10, 0x4143C100, 940, 0x43034000, 0x21,
+            Resources="0x43034000, 0x21,
             0x40800100, 1113, 0x40804100, 1497, 0x41000000, 0x4, 0x43048000, 0x32, 0x43020000, 100"/>
 
         <!-- same settings for all the qvr power levels intentionally -->
@@ -1350,7 +1334,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001337" Enable="true" Timeout="0" Target="montaguep"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera close tunings-->
@@ -1363,7 +1347,7 @@
          <!-- MPCTLV3_MIN_FREQ_CLUSTER_LITTLE_CORE_0, ~1.9 Ghz -->
          <Config
              Id="0x00001338" Enable="true" Timeout="0" Target="montaguep"
-             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40CA8000, 0x2, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
+             Resources="0x40400000, 0x1, 0x40C00000, 0x1, 0x40804000, 0XFFF, 0x40800000, 0XFFF,
              0x40804100, 0XFFF, 0x40800100, 0XFFF"/>
 
          <!-- camera snapshot tunings-->
