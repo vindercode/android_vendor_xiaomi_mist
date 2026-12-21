@@ -5447,7 +5447,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libbinder_ndk",
                 "android.hardware.soundtrigger3-V1-ndk",
-                "android.media.audio.common.types-V2-ndk_mist",
+                "android.media.audio.common.types-V2-ndk",
                 "libar-pal",
                 "libmisight",
                 "libc++",
