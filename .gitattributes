@@ -1,2 +1,2 @@
 /proprietary/** -text
-/radio/** -text
+radio/* filter=lfs diff=lfs merge=lfs -text
